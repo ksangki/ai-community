@@ -54,7 +54,7 @@ details.toc-part>summary{cursor:pointer} details.toc-part>ul{margin-top:.2rem}
 <meta name="description" content="사내 AI 커뮤니티 운영자와 AX 추진 조직, 팀장·임원·HR을 위한 사내 문제 해결 모임 운영 설계서. 짧은 질문은 AI 도구로 돌려보내고 중간 크기 문제를 받는 창구와 접수 양식, 공개한 우선순위 기준, 코치 역할 매칭, 반 쪽짜리 해결 기록, 봇의 넘김 경로, 정해진 날의…" />
 <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2064%2064%27%3E%3Crect%20width%3D%2764%27%20height%3D%2764%27%20rx%3D%2712%27%20fill%3D%27%239a6b1c%27/%3E%3Ctext%20x%3D%2732%27%20y%3D%2744%27%20font-size%3D%2734%27%20text-anchor%3D%27middle%27%20fill%3D%27white%27%20font-family%3D%27sans-serif%27%20font-weight%3D%27700%27%3EA%3C/text%3E%3C/svg%3E" />
 <link rel="canonical" href="https://ksangki.github.io/ai-community/" />
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Book", "name": "AI 시대, 커뮤니티에 대해 말하다: 질문은 AI에게 맡기고 문제는 함께 푸는 사내 모임 만들기", "inLanguage": "ko", "author": {"@type": "Person", "name": "김상기"}, "bookEdition": "1.2.0", "datePublished": "2026-12-07", "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/", "description": "사내 AI 커뮤니티 운영자와 AX 추진 조직, 팀장·임원·HR을 위한 사내 문제 해결 모임 운영 설계서. 짧은 질문은 AI 도구로 돌려보내고 중간 크기 문제를 받는 창구와 접수 양식, 공개한 우선순위 기준, 코치 역할 매칭, 반 쪽짜리 해결 기록, 봇의 넘김 경로, 정해진 날의…", "url": "https://ksangki.github.io/ai-community/", "image": "https://ksangki.github.io/ai-community/cover.png"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Book", "name": "AI 시대, 커뮤니티에 대해 말하다: 질문은 AI에게 맡기고 문제는 함께 푸는 사내 모임 만들기", "inLanguage": "ko", "author": {"@type": "Person", "name": "김상기"}, "bookEdition": "1.2.1", "datePublished": "2026-12-07", "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/", "description": "사내 AI 커뮤니티 운영자와 AX 추진 조직, 팀장·임원·HR을 위한 사내 문제 해결 모임 운영 설계서. 짧은 질문은 AI 도구로 돌려보내고 중간 크기 문제를 받는 창구와 접수 양식, 공개한 우선순위 기준, 코치 역할 매칭, 반 쪽짜리 해결 기록, 봇의 넘김 경로, 정해진 날의…", "url": "https://ksangki.github.io/ai-community/", "image": "https://ksangki.github.io/ai-community/cover.png"}</script>
 <style id="reader-css">
 [id]{scroll-margin-top:64px}
 .alias{display:block;height:0}
@@ -66,17 +66,18 @@ h1:hover>.anchor,h2:hover>.anchor,h3:hover>.anchor,.anchor:focus{opacity:1}
 .reader-bar button{font:inherit;font-size:.82rem;line-height:1;padding:.5rem .7rem;border-radius:999px;border:1px solid var(--line);background:var(--bg);color:var(--text);cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.12)}
 .reader-bar button:hover,.reader-bar button[aria-expanded="true"]{border-color:var(--accent);color:var(--accent)}
 body{padding-top:56px}
-#reader-toc{position:fixed;top:0;left:0;bottom:0;width:min(320px,86vw);background:var(--bg);border-right:1px solid var(--line);z-index:58;overflow-y:auto;padding:16px 14px 40px;box-sizing:border-box;transform:translateX(-105%);transition:transform .2s;font-size:.9rem;line-height:1.5}
-#reader-toc.open{transform:none;box-shadow:0 0 40px rgba(0,0,0,.3)}
+#reader-toc{position:fixed;top:0;left:0;bottom:0;width:min(320px,86vw);background:var(--bg);border-right:1px solid var(--line);z-index:58;overflow-y:auto;padding:16px 14px 40px;box-sizing:border-box;transform:translateX(-105%);visibility:hidden;transition:transform .2s,visibility 0s .2s;font-size:.9rem;line-height:1.5}
+#reader-toc.open{transform:none;visibility:visible;transition:transform .2s,visibility 0s;box-shadow:0 0 40px rgba(0,0,0,.3)}
 #reader-toc .toc-h{font-weight:800;margin:0 0 8px;font-size:.95rem}
 #reader-toc ol{list-style:none;margin:0;padding:0}
 #reader-toc li a{display:block;padding:.28rem .5rem;border-radius:6px;text-decoration:none;color:var(--text)}
 #reader-toc li.part a{color:var(--muted);font-weight:700;margin-top:.5rem;font-size:.82rem}
 #reader-toc li a:hover{background:var(--panel)}
 #reader-toc li a.on{color:var(--accent);background:var(--panel);font-weight:700}
+a.cite{color:inherit;text-decoration:underline dotted;text-underline-offset:3px}a.cite:hover{color:var(--accent)}
 #reader-shade{position:fixed;inset:0;background:rgba(0,0,0,.35);z-index:57;display:none}
 #reader-shade.open{display:block}
-@media (min-width:1360px){#reader-toc{transform:none;top:56px;bottom:auto;max-height:calc(100vh - 72px);left:max(12px,calc(50% - 410px - 296px));width:270px;border:1px solid var(--line);border-radius:10px;box-shadow:none}#reader-toc.open{box-shadow:none}#btn-toc{display:none}#reader-shade{display:none!important}}
+@media (min-width:1360px){#reader-toc{transform:none;visibility:visible;top:56px;bottom:auto;max-height:calc(100vh - 72px);left:max(12px,calc(50% - 410px - 296px));width:270px;border:1px solid var(--line);border-radius:10px;box-shadow:none}#reader-toc.open{box-shadow:none}#btn-toc{display:none}#reader-shade{display:none!important}}
 #reader-search{position:fixed;top:52px;right:10px;left:10px;max-width:520px;margin-left:auto;z-index:59;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:12px;box-shadow:0 12px 36px rgba(0,0,0,.25);display:none;box-sizing:border-box}
 #reader-search.open{display:block}
 #reader-search input{width:100%;box-sizing:border-box;font:inherit;font-size:1rem;padding:.5rem .7rem;border:1px solid var(--line);border-radius:8px;background:var(--panel);color:var(--text)}
@@ -111,7 +112,7 @@ body{padding-top:56px}
 <nav id="reader-toc" aria-label="목차"><p class="toc-h">목차</p><ol><li class=""><a href="#preface">서문. 문을 닫은 커뮤니티와 남은 질문 넷</a></li><li class="part"><a href="#part-1">1부. 묻는 곳이 바뀐 뒤의 사내 커뮤니티</a></li><li class=""><a href="#ch01">1장. 쉬운 질문은 AI에게 가고 회사 고유의 문제가 사내에 남는다</a></li><li class=""><a href="#ch02">2장. 문제 해결 모임은 혼자 풀기 버거운 문제를 받는다</a></li><li class="part"><a href="#part-2">2부. 문제 한 건이 지나가는 길</a></li><li class=""><a href="#ch03">3장. 문제는 한 창구에서 받고 받았다는 답부터 보낸다</a></li><li class=""><a href="#ch04">4장. 무엇부터 풀지는 미리 공개한 기준으로 정한다</a></li><li class=""><a href="#ch05">5장. 검증된 전문가는 남이 풀도록 돕는 사람이다</a></li><li class=""><a href="#ch06">6장. 해결 기록에는 확인한 사람과 달라진 것을 남긴다</a></li><li class=""><a href="#ch07">7장. 에이전트를 앞에 세우면 사람에게 넘길 길도 함께 낸다</a></li><li class="part"><a href="#part-3">3부. 모임을 오래 돌리는 구조</a></li><li class=""><a href="#ch08">8장. 모임은 정해진 날에 열어야 잊히지 않는다</a></li><li class=""><a href="#ch09">9장. 운영자가 지치기 전에 역할을 나눠 둔다</a></li><li class="part"><a href="#part-4">4부. 시간을 내주는 쪽의 결정과 출범</a></li><li class=""><a href="#ch10">10장. 팀원이 모임에 쓰는 시간은 팀이 돌려받을 것과 함께 정한다</a></li><li class=""><a href="#ch11">11장. 경영진은 해도 된다고 알리되 참여를 시키지 않는다</a></li><li class=""><a href="#ch12">12장. 첫 석 달은 사람보다 문제를 먼저 모은다</a></li><li class=""><a href="#epilogue">맺음말. 꼭 필요해서 하는 일부터</a></li><li class=""><a href="#appendix-a">부록 A. 이 책의 도구 12개를 한 달에 쓰는 시간</a></li><li class=""><a href="#appendix-b">부록 B. 팀장·HR·노무에게 가져갈 질문</a></li><li class=""><a href="#appendix-c">부록 C. 참고문헌</a></li></ol></nav><div id="reader-shade"></div>
 <div id="reader-search" role="search"><input id="reader-q" type="search" placeholder="본문에서 찾기 (예: 접수 양식)" aria-label="본문 검색" /><p class="s-count" id="reader-count" aria-live="polite">두 글자 이상 입력하면 소절 목록이 나옵니다.</p><ol id="reader-res"></ol></div>
 
-<div class="cover-hero"><img src="cover.png" alt="AI 시대, 커뮤니티에 대해 말하다 표지" fetchpriority="high" width="1600" height="2400" /><div class="hero-info"><p class="hero-title">AI 시대, 커뮤니티에 대해 말하다</p><p class="hero-sub">질문은 AI에게 맡기고 문제는 함께 푸는 사내 모임 만들기</p><p class="hero-meta">김상기 · v1.2.0 · 2026-12-07</p><p class="hero-note">계속 고쳐 가는 책입니다. 고친 내용은 <a href="#changelog">변경 이력</a>에 남깁니다.</p><div class="dl"><a href="epub/AI-시대,-커뮤니티에-대해-말하다-v1.2.0.epub">EPUB 내려받기</a><a href="BOOK.md">책 소개</a><a href="presentation/">발표자료</a><a href="https://github.com/ksangki/ai-community" rel="noopener noreferrer" target="_blank">GitHub</a></div><div class="paths"><p class="paths-h">역할별로 읽기</p><div class="path-tabs"><details class="path"><summary>모임 운영자·사내 커뮤니티 담당 코스 · 10장</summary><p class="hero-meta">10·11장은 팀장·임원에게 가져갈 질문을 확인하는 용도로 읽는다</p><ol><li><a href="#ch01">1장. 쉬운 질문은 AI에게 가고 회사 고유의 문제가 사내에 남는다</a></li><li><a href="#ch02">2장. 문제 해결 모임은 혼자 풀기 버거운 문제를 받는다</a></li><li><a href="#ch03">3장. 문제는 한 창구에서 받고 받았다는 답부터 보낸다</a></li><li><a href="#ch04">4장. 무엇부터 풀지는 미리 공개한 기준으로 정한다</a></li><li><a href="#ch05">5장. 검증된 전문가는 남이 풀도록 돕는 사람이다</a></li><li><a href="#ch06">6장. 해결 기록에는 확인한 사람과 달라진 것을 남긴다</a></li><li><a href="#ch07">7장. 에이전트를 앞에 세우면 사람에게 넘길 길도 함께 낸다</a></li><li><a href="#ch08">8장. 모임은 정해진 날에 열어야 잊히지 않는다</a></li><li><a href="#ch09">9장. 운영자가 지치기 전에 역할을 나눠 둔다</a></li><li><a href="#ch12">12장. 첫 석 달은 사람보다 문제를 먼저 모은다</a></li></ol></details><details class="path"><summary>AX 추진 조직 코스 · 6장</summary><p class="hero-meta">8장 지표 절은 선택</p><ol><li><a href="#ch01">1장. 쉬운 질문은 AI에게 가고 회사 고유의 문제가 사내에 남는다</a></li><li><a href="#ch02">2장. 문제 해결 모임은 혼자 풀기 버거운 문제를 받는다</a></li><li><a href="#ch04">4장. 무엇부터 풀지는 미리 공개한 기준으로 정한다</a></li><li><a href="#ch07">7장. 에이전트를 앞에 세우면 사람에게 넘길 길도 함께 낸다</a></li><li><a href="#ch11">11장. 경영진은 해도 된다고 알리되 참여를 시키지 않는다</a></li><li><a href="#ch12">12장. 첫 석 달은 사람보다 문제를 먼저 모은다</a></li></ol></details><details class="path"><summary>팀장 코스 · 5장</summary><p class="hero-meta">6장 소절 「소속 리더가 보는 자리」, 9장 끝 3열 표, 각 장 끝 3열 표의 팀장 칸을 함께 본다. 5·7·8장 본문은 건너뛰어도 된다</p><ol><li><a href="#ch01">1장. 쉬운 질문은 AI에게 가고 회사 고유의 문제가 사내에 남는다</a></li><li><a href="#ch02">2장. 문제 해결 모임은 혼자 풀기 버거운 문제를 받는다</a></li><li><a href="#ch04">4장. 무엇부터 풀지는 미리 공개한 기준으로 정한다</a></li><li><a href="#ch10">10장. 팀원이 모임에 쓰는 시간은 팀이 돌려받을 것과 함께 정한다</a></li><li><a href="#ch12">12장. 첫 석 달은 사람보다 문제를 먼저 모은다</a></li></ol></details><details class="path"><summary>임원·HR·노무 코스 · 7장</summary><p class="hero-meta">자발 모임 활동을 평가에 반영한 공개 사례는 찾지 못했다(10장)</p><ol><li><a href="#ch01">1장. 쉬운 질문은 AI에게 가고 회사 고유의 문제가 사내에 남는다</a></li><li><a href="#ch02">2장. 문제 해결 모임은 혼자 풀기 버거운 문제를 받는다</a></li><li><a href="#ch06">6장. 해결 기록에는 확인한 사람과 달라진 것을 남긴다</a></li><li><a href="#ch09">9장. 운영자가 지치기 전에 역할을 나눠 둔다</a></li><li><a href="#ch10">10장. 팀원이 모임에 쓰는 시간은 팀이 돌려받을 것과 함께 정한다</a></li><li><a href="#ch11">11장. 경영진은 해도 된다고 알리되 참여를 시키지 않는다</a></li><li><a href="#ch12">12장. 첫 석 달은 사람보다 문제를 먼저 모은다</a></li></ol></details><details class="path"><summary>모임 참여 실무자 코스 · 5장</summary><p class="hero-meta">문제를 내는 쪽과 푸는 쪽 모두에게 필요한 장</p><ol><li><a href="#ch01">1장. 쉬운 질문은 AI에게 가고 회사 고유의 문제가 사내에 남는다</a></li><li><a href="#ch03">3장. 문제는 한 창구에서 받고 받았다는 답부터 보낸다</a></li><li><a href="#ch05">5장. 검증된 전문가는 남이 풀도록 돕는 사람이다</a></li><li><a href="#ch06">6장. 해결 기록에는 확인한 사람과 달라진 것을 남긴다</a></li><li><a href="#ch07">7장. 에이전트를 앞에 세우면 사람에게 넘길 길도 함께 낸다</a></li></ol></details></div></div><details class="changelog" id="changelog"><summary>변경 이력</summary><ul><li><b>v1.2.0</b> (2026-12-07) 외부 독자 의견 반영: 장 첫 줄을 독자용 안내문으로, 4장 처음 온 팀을 위한 칸(준비 보조·분기 우선권), 5장 구성원이 되는 길과 코치로 자라는 길, 6장 해결 기록에 보증 뒤 운영 주인·비용·폐기 조건, 본문 인용 저자-연도 통일, 부록 A 운영자 총 부하 어림 추가</li><li><b>v1.1.0</b> (2026-12-06) Codex 교차 검토 반영: Deci 외·Bayus 해석 정정, 도구 사이 규칙 통일(응답 목표·승계·작성 기한·외부 공개 동의·판정 집계·정의서 분기 갱신과 부록 A 재계산), 저자 경험 표현 몇 곳, 참고문헌 1건 추가, 삽화 설명 정리</li><li><b>v1.0.0</b> (2026-12-06) 초판</li></ul></details></div></div>
+<div class="cover-hero"><img src="cover.png" alt="AI 시대, 커뮤니티에 대해 말하다 표지" fetchpriority="high" width="1600" height="2400" /><div class="hero-info"><p class="hero-title">AI 시대, 커뮤니티에 대해 말하다</p><p class="hero-sub">질문은 AI에게 맡기고 문제는 함께 푸는 사내 모임 만들기</p><p class="hero-meta">김상기 · v1.2.1 · 2026-12-07</p><p class="hero-note">계속 고쳐 가는 책입니다. 고친 내용은 <a href="#changelog">변경 이력</a>에 남깁니다.</p><div class="dl"><a href="epub/AI-시대,-커뮤니티에-대해-말하다-v1.2.1.epub">EPUB 내려받기</a><a href="BOOK.md">책 소개</a><a href="presentation/">발표자료</a><a href="https://github.com/ksangki/ai-community" rel="noopener noreferrer" target="_blank">GitHub</a></div><div class="paths"><p class="paths-h">역할별로 읽기</p><div class="path-tabs"><details class="path"><summary>모임 운영자·사내 커뮤니티 담당 코스 · 10장</summary><p class="hero-meta">10·11장은 팀장·임원에게 가져갈 질문을 확인하는 용도로 읽는다</p><ol><li><a href="#ch01">1장. 쉬운 질문은 AI에게 가고 회사 고유의 문제가 사내에 남는다</a></li><li><a href="#ch02">2장. 문제 해결 모임은 혼자 풀기 버거운 문제를 받는다</a></li><li><a href="#ch03">3장. 문제는 한 창구에서 받고 받았다는 답부터 보낸다</a></li><li><a href="#ch04">4장. 무엇부터 풀지는 미리 공개한 기준으로 정한다</a></li><li><a href="#ch05">5장. 검증된 전문가는 남이 풀도록 돕는 사람이다</a></li><li><a href="#ch06">6장. 해결 기록에는 확인한 사람과 달라진 것을 남긴다</a></li><li><a href="#ch07">7장. 에이전트를 앞에 세우면 사람에게 넘길 길도 함께 낸다</a></li><li><a href="#ch08">8장. 모임은 정해진 날에 열어야 잊히지 않는다</a></li><li><a href="#ch09">9장. 운영자가 지치기 전에 역할을 나눠 둔다</a></li><li><a href="#ch12">12장. 첫 석 달은 사람보다 문제를 먼저 모은다</a></li></ol></details><details class="path"><summary>AX 추진 조직 코스 · 6장</summary><p class="hero-meta">8장 지표 절은 선택</p><ol><li><a href="#ch01">1장. 쉬운 질문은 AI에게 가고 회사 고유의 문제가 사내에 남는다</a></li><li><a href="#ch02">2장. 문제 해결 모임은 혼자 풀기 버거운 문제를 받는다</a></li><li><a href="#ch04">4장. 무엇부터 풀지는 미리 공개한 기준으로 정한다</a></li><li><a href="#ch07">7장. 에이전트를 앞에 세우면 사람에게 넘길 길도 함께 낸다</a></li><li><a href="#ch11">11장. 경영진은 해도 된다고 알리되 참여를 시키지 않는다</a></li><li><a href="#ch12">12장. 첫 석 달은 사람보다 문제를 먼저 모은다</a></li></ol></details><details class="path"><summary>팀장 코스 · 5장</summary><p class="hero-meta">6장 소절 「소속 리더가 보는 자리」, 9장 끝 3열 표, 각 장 끝 3열 표의 팀장 칸을 함께 본다. 5·7·8장 본문은 건너뛰어도 된다</p><ol><li><a href="#ch01">1장. 쉬운 질문은 AI에게 가고 회사 고유의 문제가 사내에 남는다</a></li><li><a href="#ch02">2장. 문제 해결 모임은 혼자 풀기 버거운 문제를 받는다</a></li><li><a href="#ch04">4장. 무엇부터 풀지는 미리 공개한 기준으로 정한다</a></li><li><a href="#ch10">10장. 팀원이 모임에 쓰는 시간은 팀이 돌려받을 것과 함께 정한다</a></li><li><a href="#ch12">12장. 첫 석 달은 사람보다 문제를 먼저 모은다</a></li></ol></details><details class="path"><summary>임원·HR·노무 코스 · 7장</summary><p class="hero-meta">자발 모임 활동을 평가에 반영한 공개 사례는 찾지 못했다(10장)</p><ol><li><a href="#ch01">1장. 쉬운 질문은 AI에게 가고 회사 고유의 문제가 사내에 남는다</a></li><li><a href="#ch02">2장. 문제 해결 모임은 혼자 풀기 버거운 문제를 받는다</a></li><li><a href="#ch06">6장. 해결 기록에는 확인한 사람과 달라진 것을 남긴다</a></li><li><a href="#ch09">9장. 운영자가 지치기 전에 역할을 나눠 둔다</a></li><li><a href="#ch10">10장. 팀원이 모임에 쓰는 시간은 팀이 돌려받을 것과 함께 정한다</a></li><li><a href="#ch11">11장. 경영진은 해도 된다고 알리되 참여를 시키지 않는다</a></li><li><a href="#ch12">12장. 첫 석 달은 사람보다 문제를 먼저 모은다</a></li></ol></details><details class="path"><summary>모임 참여 실무자 코스 · 5장</summary><p class="hero-meta">문제를 내는 쪽과 푸는 쪽 모두에게 필요한 장</p><ol><li><a href="#ch01">1장. 쉬운 질문은 AI에게 가고 회사 고유의 문제가 사내에 남는다</a></li><li><a href="#ch03">3장. 문제는 한 창구에서 받고 받았다는 답부터 보낸다</a></li><li><a href="#ch05">5장. 검증된 전문가는 남이 풀도록 돕는 사람이다</a></li><li><a href="#ch06">6장. 해결 기록에는 확인한 사람과 달라진 것을 남긴다</a></li><li><a href="#ch07">7장. 에이전트를 앞에 세우면 사람에게 넘길 길도 함께 낸다</a></li></ol></details></div></div><details class="changelog" id="changelog"><summary>변경 이력</summary><ul><li><b>v1.2.1</b> (2026-12-07) 외부 독자 2차 의견 반영: 5장 스스로 신청할 때도 첫 모임 전 팀장 협의 한 장, 처음 온 팀 준비 보조를 접수 확인 담당의 일로 통일(건당 10분·월 2건, 3·4·9장과 부록 A), 4장 분기 우선권으로 밀린 문제의 회신 예시와 기준표 안 규칙임을 명시, 6장 6번 칸 표기와 두 줄 상한, 부록 A 접수 확인 담당 70분과 운영자가 겸하는 달의 총 부하. 웹판 본문 인용을 참고문헌 항목으로 잇고, 닫힌 목차 서랍을 키보드 탭에서 뺌</li><li><b>v1.2.0</b> (2026-12-07) 외부 독자 의견 반영: 장 첫 줄을 독자용 안내문으로, 4장 처음 온 팀을 위한 칸(준비 보조·분기 우선권), 5장 구성원이 되는 길과 코치로 자라는 길, 6장 해결 기록에 보증 뒤 운영 주인·비용·폐기 조건, 본문 인용 저자-연도 통일, 부록 A 운영자 총 부하 어림 추가</li><li><b>v1.1.0</b> (2026-12-06) Codex 교차 검토 반영: Deci 외·Bayus 해석 정정, 도구 사이 규칙 통일(응답 목표·승계·작성 기한·외부 공개 동의·판정 집계·정의서 분기 갱신과 부록 A 재계산), 저자 경험 표현 몇 곳, 참고문헌 1건 추가, 삽화 설명 정리</li><li><b>v1.0.0</b> (2026-12-06) 초판</li></ul></details></div></div>
 <figure class="web-video" id="opening-video"><video controls playsinline preload="metadata" poster="media/opening.jpg" aria-label="오프닝 영상"><source src="media/opening.mp4" type="video/mp4" /><track kind="subtitles" srclang="ko" label="한국어" src="media/opening.vtt" default /></video><figcaption>오프닝 영상 (90초) · AI가 받아 간 쉬운 질문 뒤에 남는 회사 고유의 문제 한 장이 도구 12개로 이어지는 길 · 내레이션 음성: Microsoft Edge 읽어 주기(ko-KR-Hyunsu)</figcaption></figure>
 <figure class="web-video"><video controls playsinline preload="metadata" poster="media/talk.jpg" aria-label="발표 영상"><source src="media/talk.mp4" type="video/mp4" /><track kind="subtitles" srclang="ko" label="한국어" src="media/talk.vtt" default /></video><figcaption>발표 영상 (12분, 슬라이드 40장 요약) · 내레이션 음성: Microsoft Edge 읽어 주기(ko-KR-Hyunsu)</figcaption></figure>
 
@@ -128,7 +129,7 @@ body{padding-top:56px}
 <h1>AI 시대, 커뮤니티에 대해 말하다<a class="anchor" href="#ch001.xhtml_ai-시대-커뮤니티에-대해-말하다" aria-label="이 제목 주소">#</a></h1>
 <p>질문은 AI에게 맡기고 문제는 함께 푸는 사내 모임 만들기</p>
 <p><strong>저자:</strong> 김상기 · <strong>판본:</strong>
-v1.2.0(2026-12-07)</p>
+v1.2.1(2026-12-07)</p>
 <section id="toc" class="level2"><span id="ch001.xhtml_차례" class="alias"></span>
 <h2>차례<a class="anchor" href="#toc" aria-label="이 제목 주소">#</a></h2>
 <ul>
@@ -485,8 +486,8 @@ alt="그림 1-1. Stack Overflow 월별 질문 수(Stack Exchange API, 2026년 12
 다시 펼치지 않고, 그 책 이후에 나온 연구 셋만 새로 본다. 셋 모두 줄어든
 양보다 남은 것의 모양을 묻는다.</p>
 <p>첫째는 남은 질문의 모양이다. Helic과 Santos는 ChatGPT 이후 Stack
-Overflow에 남은 질문이 더 길고 더 어려워졌다고 보고했다(Helic·Santos
-2026). 둘째는 어떤 질문이 먼저 빠졌는가다. Han 외는 2020~2025년 질문
+Overflow에 남은 질문이 더 길고 더 어려워졌다고 보고했다(<a class="cite" href="#ref-1">Helic·Santos
+2026</a>). 둘째는 어떤 질문이 먼저 빠졌는가다. Han 외는 2020~2025년 질문
 200만 개 넘게를 분석해, 쉬운 질문은 급감하고 어려운 질문의 비중이
 늘었으며, 데이터가 많은 주제는 비중을 잃고 데이터가 적은 주제가 늘었다고
 썼다(2026년 9월 arXiv 프리프린트, 동료 검토 전). 저자들은 생성형 AI가
@@ -565,7 +566,7 @@ Q&amp;A를 어디에 두려 하는지 보여 주는 신호로만 읽자. 사람�
 <p>사일로 쪽에도 연구가 하나 있다. P&amp;G 전문가 776명을 대상으로 한
 현장 실험에서, AI를 쓴 개인은 AI 없이 일한 팀만큼 성과를 냈고, 연구개발
 직군과 상업 직군이 각자 자기 쪽으로 치우친 해법을 내던 경향이
-옅어졌다(Dell’Acqua 외 2025). 한 회사의 전문가를 대상으로 한 실험이라
+옅어졌다(<a class="cite" href="#ref-32">Dell’Acqua 외 2025</a>). 한 회사의 전문가를 대상으로 한 실험이라
 범위는 좁다(NBER 워킹 페이퍼, 동료 검토 전).</p>
 <p>이 자료들을 이어 보면, 예전에는 다른 부서의 전문가에게 물어야 알 수
 있던 관점의 일부를 이제 AI 도구가 먼저 건넨다는 그림이 나온다(이 책의
@@ -913,7 +914,7 @@ class="level2">
 <p>(사내 커뮤니티가 문을 닫은 과정의 1차 회고는 공개된 것이 드물어, 이
 장의 종료 사례는 저자 경험 하나다.)</p>
 <p>한 사례만으로 구조를 말하기는 조심스럽다. 사내 커뮤니티 밖, 오픈소스
-쪽에서 비슷한 구조를 본 연구가 있다. Miller 외(2019)는 설문과 생존
+쪽에서 비슷한 구조를 본 연구가 있다. <a class="cite" href="#ref-2">Miller 외(2019)</a>는 설문과 생존
 분석으로 오픈소스 기여자가 왜 그만두는지를 살폈다. 주로 업무 시간대에
 기여하는 사람과 이직 같은 전환을 겪은 사람은 그만둘 위험이 높았고,
 활동량이 많거나 인기 있는 프로젝트에서 일하는 사람은 위험이 낮았다.</p>
@@ -1041,8 +1042,8 @@ alt="그림 2-1. 문제 크기 세 층과 모임이 맡는 층(이 책의 제안
 듣는 “길드”도 그중 하나다.</p>
 <p>가장 가까운 이웃은 <strong>실천 공동체(CoP)</strong>다. Wenger와
 동료들은 실천 공동체를 공동의 관심 영역, 그 안의 관계, 함께 쌓아 가는
-실천으로 묶인 사람들로 설명했다(Wenger·McDermott·Snyder 2002). Wenger와
-Snyder(2000)는 실천 공동체가 스스로 조직되기 때문에 감독과 간섭에 잘
+실천으로 묶인 사람들로 설명했다(<a class="cite" href="#ref-3">Wenger·McDermott·Snyder 2002</a>). <a class="cite" href="#ref-4">Wenger와
+Snyder(2000)</a>는 실천 공동체가 스스로 조직되기 때문에 감독과 간섭에 잘
 맞지 않으며, 관리자가 할 일은 공동체를 명령으로 만드는 것이 아니라
 사람을 모으고 기반을 대고 그 가치를 다른 방식으로 측정하는 것이라고
 썼다. 실천 공동체의 중심은 실천의 공유다. 이 책의 모임은 받은 문제가
@@ -1080,7 +1081,7 @@ that GitLab doesn’t accrue bureaucracy.” 문제 하나에 묶인 조직이 �
 상설이고, 그 안에서 문제마다 워킹그룹처럼 사람이 모였다 흩어진다고 보면
 된다.</p>
 <p>넷째와 다섯째는 짧게 짚자. <strong>이너소스</strong>는 사내에서
-오픈소스 개발 방식을 쓰는 것을 말한다(Capraro·Riehle 2016). 팀 경계를
+오픈소스 개발 방식을 쓰는 것을 말한다(<a class="cite" href="#ref-5">Capraro·Riehle 2016</a>). 팀 경계를
 넘는 기여라는 점은 모임과 같지만 중심은 코드 기여다. <strong>사내
 해커톤</strong>은 정해진 시간에 본업 밖 과제를 만드는 행사다. Facebook
 엔지니어링 블로그는 2012년 글에서 첫 공식 해커톤을 2007년에 열었고 대략
@@ -1184,7 +1185,7 @@ alt="그림 2-2. 문제 해결 모임과 이웃 조직의 자리" loading="lazy"
 구석”으로 남는다는 것이다. 그는 그 원인으로 선택 참석, 불분명한 목표와
 역할, 기술 문제를 풀어 주기를 바라는 경영진의 기대와 엔지니어의 시간
 부족 사이의 충돌을 들었다.</p>
-<p>반대쪽 경고도 있다. Thompson(2005)은 실천 공동체에 대한 조직의 구조적
+<p>반대쪽 경고도 있다. <a class="cite" href="#ref-6">Thompson(2005)</a>은 실천 공동체에 대한 조직의 구조적
 개입에는 하한과 상한이 있고, 구조가 너무 많으면 공동체가 무너질 수
 있다고 썼다. 앞에서 본 Wenger와 Snyder도 실천 공동체가 감독과 간섭에 잘
 맞지 않는다고 했다. 구조가 없으면 조용히 사라지고, 구조가 지나치면
@@ -1712,12 +1713,14 @@ class="level2">
 된다. 한 달씩 돌아가며 맡으니 한 사람에게 일이 쌓이지 않는다. 다른
 역할과의 나눔은 9장의 역할 나눔표에 모은다.</p>
 <p>접수 확인 담당이 하지 않을 일도 정해 두자. 접수 표시에 해결 날짜를
-적지 않는다. 문제를 직접 풀기 시작하지 않는다. 짧은 질문인지 중간 크기
-문제인지 애매하면 혼자 판단해 돌려보내지 말고 모임 날로 넘긴다. 접수
-확인 담당이 휴가를 가면 다음 달 담당이 그 주만 대신 맡는다. 담당이 바뀔
-때는 아직 접수 표시만 보내고 모임 날을 기다리는 문제가 몇 건인지 한 줄로
-넘겨준다. 일이 단순할수록 한 달씩 돌아가며 맡기 쉽고, 돌아가며 맡을수록
-한 사람이 창구에 묶이지 않는다.</p>
+적지 않는다. 문제를 직접 풀기 시작하지 않는다. 빈칸을 대신 채워 주지
+않는다. 처음 창구를 찾은 팀에만 4장의 준비 보조로 채울 길을 함께 짚는데,
+건당 10분, 한 달 2건까지다. 짧은 질문인지 중간 크기 문제인지 애매하면
+혼자 판단해 돌려보내지 말고 모임 날로 넘긴다. 접수 확인 담당이 휴가를
+가면 다음 달 담당이 그 주만 대신 맡는다. 담당이 바뀔 때는 아직 접수
+표시만 보내고 모임 날을 기다리는 문제가 몇 건인지 한 줄로 넘겨준다. 일이
+단순할수록 한 달씩 돌아가며 맡기 쉽고, 돌아가며 맡을수록 한 사람이
+창구에 묶이지 않는다.</p>
 <figure>
 <img src="media/media/file7.svg"
 alt="그림 3-1. 문제 한 건의 접수 흐름(이 책의 제안)" loading="lazy" decoding="async" width="1000" height="560" />
@@ -2154,13 +2157,13 @@ Challenge.gov의 규모나 성과 수치는 쓰지 않고, 문제와 기준을 �
 이름이 자주 보이는 사람과 팀이 생긴다. 그들의 문제는 기준을 잘 채운다.
 데이터도 담당자도 늘 준비돼 있고, 결과를 쓸 사람도 정해져 있다. 그러니
 점수가 높고, 모임은 그들의 문제를 자주 맡는다.</p>
-<p>아이디어 공모 쪽에 이 현상을 본 연구가 있다. Bayus(2013)는 Dell이
+<p>아이디어 공모 쪽에 이 현상을 본 연구가 있다. <a class="cite" href="#ref-7">Bayus(2013)</a>는 Dell이
 고객에게 제품 아이디어를 받던 플랫폼을 분석했다. 아이디어를 반복해서
 내는 사람은 한 번만 낸 사람보다 채택될 아이디어를 낼 가능성이 높았지만,
 그 성공을 되풀이하기는 어려웠다. 한 번 채택된 사람은 이미 채택된 것과
 비슷한 아이디어를 내는 경향이 있어 아이디어의 다양성이 줄었고, 다른
 사람의 아이디어에 다양하게 댓글을 다는 활동이 이를 일부
-누그러뜨렸다(Bayus 2013). 고객 대상 플랫폼의 연구라 사내 모임에 그대로
+누그러뜨렸다(<a class="cite" href="#ref-7">Bayus 2013</a>). 고객 대상 플랫폼의 연구라 사내 모임에 그대로
 옮기기는 어렵다.</p>
 <p>Bayus의 결과를 모임으로 옮기면, 기준을 잘 아는 사람과 팀이 문제를
 자주 내고 그들의 문제가 자주 뽑힐 때 모임이 푸는 문제의 폭이 좁아질 수
@@ -2175,13 +2178,15 @@ Challenge.gov의 규모나 성과 수치는 쓰지 않고, 문제와 기준을 �
 둘째, 처음 온 팀을 위한 칸을 따로 둔다. 접수 확인 담당은 처음 창구를
 찾은 팀의 양식에 데이터나 검증자가 비어 있으면, 점수를 매기기 전에 그
 빈칸을 한 번 채우도록 돕는다. 누구에게 데이터 접근을 물으면 되는지,
-검증자로 누구를 적으면 되는지를 함께 짚는 준비 보조다. 그리고 분기마다
-한 건은 고르지 않는 조건을 넘은 처음 온 팀의 문제를 점수와 관계없이 먼저
-맡는다. 셋째, Bayus의 연구에서 다양성의 감소를 누그러뜨린 활동을 빌려
-온다. 문제를 자주 내는 사람에게 다른 사람의 문제를 함께 풀어 보자고
-청한다. 문제를 내기만 하던 사람이 다른 팀의 문제를 들여다보면, 자기 팀
-문제를 보는 눈도 넓어진다. 그 사람이 다음에 내는 문제는 아마 조금 다를
-것이다.</p>
+검증자로 누구를 적으면 되는지를 함께 짚는 준비 보조다. 건당 10분, 한 달
+2건까지로 잡고, 3건째부터는 다음 달로 넘긴다. 그리고 분기마다 한 건은
+고르지 않는 조건을 넘은 처음 온 팀의 문제를 점수와 관계없이 먼저 맡는다.
+이 칸은 앞에서 말한 기준 밖의 예외가 아니다. 기준표 안에 미리 적어 함께
+공개하는 규칙이다. 셋째, Bayus의 연구에서 다양성의 감소를 누그러뜨린
+활동을 빌려 온다. 문제를 자주 내는 사람에게 다른 사람의 문제를 함께 풀어
+보자고 청한다. 문제를 내기만 하던 사람이 다른 팀의 문제를 들여다보면,
+자기 팀 문제를 보는 눈도 넓어진다. 그 사람이 다음에 내는 문제는 아마
+조금 다를 것이다.</p>
 <p>쏠림은 분기마다 한 번 숫자로 확인하자. 지난 석 달 동안 모임이 맡은
 문제를 낸 팀별로 세어 본다. 가상의 예로, 열두 건 가운데 일곱 건이 한
 팀에서 나왔다면 쏠림을 의심할 만하다. 그 팀의 문제는 그대로 두고, 다른
@@ -2196,16 +2201,16 @@ Challenge.gov의 규모나 성과 수치는 쓰지 않고, 문제와 기준을 �
 받는지가 정해지지 않으면, 고른 일 자체가 헛수고가 된다.</p>
 <p>해커톤 쪽에 수치가 하나 있다. 다만 이 수치는 사내 해커톤의 것이
 아니라는 조건을 먼저 붙여 둔다. Devpost에 등록된 해커톤 프로젝트를
-분석한 연구에서, 행사 뒤 5개월 넘게 이어진 프로젝트는 약 5%였다(Nolte 외
-2020, GitHub 커밋 기준, 대부분 대학·공개 해커톤). 표본이 대학과 공개
+분석한 연구에서, 행사 뒤 5개월 넘게 이어진 프로젝트는 약 5%였다(<a class="cite" href="#ref-8">Nolte 외
+2020</a>, GitHub 커밋 기준, 대부분 대학·공개 해커톤). 표본이 대학과 공개
 행사 중심이고, 지속 여부를 코드 저장소의 커밋으로만 셌다. 사내 해커톤
 프로젝트가 행사 뒤 얼마나 이어지는지를 측정한 공개 연구는 이번에 찾지
 못했다. 그러니 이 5%를 사내 행사의 지속률로 옮겨 읽으면 안 된다. 이
 수치가 말해 주는 것은 공개 해커톤 프로젝트 대부분이 행사 뒤 이어지지
 않았다는 사실까지다. 이어 받을 사람과 구조가 없어서 멈췄을 것이라는
 해석은 원문에 없다(이 책의 추론).</p>
-<p>사내 해커톤 쪽에는 지속률 수치 대신 사례 연구가 있다. Pe-Than
-외(2022)는 한 대형 사내 해커톤(2017 Microsoft OneWeek)에 나간 5개 팀을
+<p>사내 해커톤 쪽에는 지속률 수치 대신 사례 연구가 있다. <a class="cite" href="#ref-9">Pe-Than
+외(2022)</a>는 한 대형 사내 해커톤(2017 Microsoft OneWeek)에 나간 5개 팀을
 사례로 과제 제안·선정부터 결과까지를 살폈다. 행사 뒤 프로젝트가
 이어졌는지는 팀이 그 프로젝트의 갈 곳을 찾는 데 얼마나 힘을 들였는지,
 그리고 회사의 기존 제품과 얼마나 맞는지에 달려 있었다(Human-Computer
@@ -2258,7 +2263,7 @@ Interaction). 다섯 팀의 사례라 비율을 말할 수는 없다. 그래도 
 결과를 실제 업무에 들여올 사람을 정한다. 넷째는 앞 소절에서 고를 때 함께
 정하자고 한 바로 그 이름이다.</p>
 <p>넷을 적어 내라고 하면 번거롭다고 느낄 수 있다. 오픈소스 쪽 연구가 한
-가지 이유를 보여 준다. Raman 외(2020)는 오픈소스 개발자가 잦은 기능
+가지 이유를 보여 준다. <a class="cite" href="#ref-10">Raman 외(2020)</a>는 오픈소스 개발자가 잦은 기능
 요청과 버그 요구, 그리고 공격적인 어조 때문에 스트레스를 겪는다고
 보고하고, 오픈소스 이슈 토론에서 해로운 대화를 찾는 분류기를 제안했다.
 오픈소스 메인테이너는 자발로 시간을 내는 사람이라는 점에서 구성원과
@@ -2353,8 +2358,9 @@ class="level2">
 비면 이번 달에는 고르지 않고 이유와 함께 회신한다</p>
 <p><strong>처음 온 팀을 위한 칸</strong> - 준비 보조: 처음 창구를 찾은
 팀의 양식에 데이터나 검증자가 비어 있으면, 접수 확인 담당이 점수를
-매기기 전에 한 번 채우도록 돕는다 - 분기 우선권: 분기마다 한 건은 고르지
-않는 조건을 넘은 처음 온 팀의 문제를 점수와 관계없이 먼저 맡는다</p>
+매기기 전에 한 번 채우도록 돕는다. 건당 10분, 한 달 2건까지 - 분기
+우선권: 분기마다 한 건은 고르지 않는 조건을 넘은 처음 온 팀의 문제를
+점수와 관계없이 먼저 맡는다</p>
 <figure>
 <img src="media/media/file9.svg"
 alt="그림 4-1. 선별의 흐름(이 책의 제안)" loading="lazy" decoding="async" width="1000" height="470" />
@@ -2373,7 +2379,10 @@ alt="그림 4-1. 선별의 흐름(이 책의 제안)" loading="lazy" decoding="a
 <ul>
 <li><strong>쓰는 법:</strong> 접수 확인 담당이 모임 전에 1~4번 점수를
 먼저 매겨 두고, 모임에서 함께 확인한다. 고르지 못한 문제를 낸 쪽에는
-점수가 낮았던 기준을 한 줄로 알린다</li>
+점수가 낮았던 기준을 한 줄로 알린다. 점수는 넘었는데 분기 우선권에 이번
+달 자리를 내준 문제에는 이렇게 회신한다. “점수는 기준을 넘었습니다. 이번
+달 한 자리는 기준표에 적어 둔 처음 온 팀 칸으로 갔고, 이 문제는 다음
+모임 선별에 그대로 올립니다.”</li>
 <li><strong>한 번 쓰는 시간:</strong> 문제 1건 분류에 2분. 기준표 자체의
 갱신은 분기에 한 번, 20분</li>
 <li><strong>기록 상한:</strong> 기준은 넷을 넘기지 않는다. 기준을 더하고
@@ -2423,7 +2432,8 @@ class="level2">
 <tbody>
 <tr>
 <td>기준표를 공개하고 모임 날에 기준대로 분류한다. 고르지 못한 문제에는
-이유를 회신한다. 처음 온 팀의 빈칸 채우기를 돕는다</td>
+이유를 회신한다. 처음 온 팀의 준비 보조는 접수 확인 담당의 일로 교대표에
+적는다</td>
 <td>데이터·담당자·검증자 이름을 적어 내고, 결과를 받을 사람을
 지정한다</td>
 <td>기준 공개에 동의한다. “임원 요청 문제 우선” 같은 예외를 기준 밖에서
@@ -2475,7 +2485,7 @@ class="level2">
 사람이 있고, 그 사이 새로 익힌 일을 적지 않은 사람이 있고, 부서를 옮긴
 사람도 있다. 무엇보다 명단 맨 위 몇 사람에게 연락이 몰려, 그 사람들이
 답장을 미루기 시작한다.</p>
-<p>왜 이렇게 될까? 집단이 지식을 다루는 방식부터 보자. Wegner(1987)는
+<p>왜 이렇게 될까? 집단이 지식을 다루는 방식부터 보자. <a class="cite" href="#ref-11">Wegner(1987)</a>는
 이를 교류 기억이라고 불렀다. 함께 일하는 사람들은 모든 것을 각자
 기억하지 않는다. 대신 누가 무엇을 아는지를 기억해 두고, 필요할 때 그
 사람에게 묻는 방식으로 기억을 나눠 갖는다. 오래 함께 일한 팀에서 “그건
@@ -2483,7 +2493,7 @@ class="level2">
 전문가 명단은 이 “누가 무엇을 아는가”를 종이에 옮겨 적으려는 시도다. 팀
 안에서 저절로 쌓이던 기억을 팀 밖까지 넓히려는 것이니 의도는 좋다.</p>
 <p>문제는 사람이 실제로 누군가에게 묻기까지 필요한 조건이 그보다 많다는
-데 있다. Borgatti와 Cross(2003)는 사람들이 동료에게 정보를 구하는 관계를
+데 있다. <a class="cite" href="#ref-12">Borgatti와 Cross(2003)</a>는 사람들이 동료에게 정보를 구하는 관계를
 분석해, 묻게 되는 조건을 셋으로 정리했다. 그 사람이 무엇을 아는지 알아야
 하고, 그 사람의 지식을 가치 있게 봐야 하고, 필요할 때 제때 그 사람에게
 닿을 수 있어야 한다. 셋 가운데 하나라도 빠지면 사람은 묻지 않는다. 이
@@ -2515,7 +2525,7 @@ class="level2">
 </section>
 <section id="ch009.xhtml_찾기는-두-단계로-일어난다" class="level2">
 <h2>찾기는 두 단계로 일어난다<a class="anchor" href="#ch009.xhtml_찾기는-두-단계로-일어난다" aria-label="이 제목 주소">#</a></h2>
-<p>McDonald와 Ackerman(2000)은 사람들이 조직 안에서 전문가를 찾는 과정을
+<p><a class="cite" href="#ref-13">McDonald와 Ackerman(2000)</a>은 사람들이 조직 안에서 전문가를 찾는 과정을
 두 단계로 나눴다. 첫 단계는 식별이다. 이 문제를 아는 사람이 누구인지
 후보를 추린다. 둘째 단계는 선택이다. 추린 후보 가운데 실제로 누구에게
 물을지 고른다. 두 단계는 성격이 다르다. 식별은 정보의 문제이고, 선택은
@@ -2584,7 +2594,7 @@ alt="그림 5-1. 묻게 되는 세 조건과 찾기 두 단계: 명단은 식별
 <p>이 경험과 같은 방향을 가리키는 연구가 있다. 대형 금융 서비스 회사의
 현장 실험에서 사내 소셜 도구를 6개월 쓴 집단은 “누가 무엇을 아는가”를
 맞히는 정확도가 31%, “누가 누구를 아는가”는 88% 올랐고, 쓰지 않은 집단은
-그대로였다(Leonardi 2015). 여기서 31%와 88%는 정답률이 그만큼 올랐다는
+그대로였다(<a class="cite" href="#ref-14">Leonardi 2015</a>). 여기서 31%와 88%는 정답률이 그만큼 올랐다는
 향상 비율이다. Leonardi는 이 현상을 주변 인식이라는 말로 설명한다.
 동료들이 주고받는 글을 오가며 보는 사이에, 따로 묻지 않아도 누가 무엇을
 하고 누구와 일하는지가 쌓인다는 뜻이다. 연구가 다룬 것은 한 회사의 사내
@@ -2749,7 +2759,7 @@ class="level2">
 점이다. 문제를 낸 쪽이 알고 싶은 것은 이 사람의 도움으로 자기 문제가
 풀렸는가다.</p>
 <p>AI 도구가 흔해진 지금은 이 어긋남이 더 커진다. AI가 설명을 붙이자
-사람들은 그 추천이 맞든 틀리든 받아들일 가능성이 커졌다(Bansal 외 2021).
+사람들은 그 추천이 맞든 틀리든 받아들일 가능성이 커졌다(<a class="cite" href="#ref-15">Bansal 외 2021</a>).
 이 연구가 본 것은 AI가 내놓은 추천과 설명이지 사람 전문가의 답이 아니다.
 하지만 모임에 오는 답 가운데 상당수는 이제 AI 도구를 거쳐 만들어진다(이
 책의 추론). 코치가 AI 도구로 그럴듯한 설명을 빠르게 만들어 내는 것은
@@ -2806,7 +2816,7 @@ G사의 블로그에 개발 경험이 없는 피플팀 총무 담당자가 사�
 지칠 수 있다.</p>
 <p>이 쏠림은 다른 조직에서도 보고된다. 300개 넘는 조직을 조사한
 연구자들은 대부분의 경우 가치를 더하는 협업의 20~35%가 직원 3~5%에게서
-나온다고 썼다(Cross·Rebele·Grant 2016). 학술지 논문이 아니라 경영 잡지에
+나온다고 썼다(<a class="cite" href="#ref-61">Cross·Rebele·Grant 2016</a>). 학술지 논문이 아니라 경영 잡지에
 실린 연구자들의 기고라는 점은 감안해야 한다. 연구가 보고한 방향은 도움이
 오가는 조직에서 도움이 소수에게 몰린다는 것이다.</p>
 <p>모임은 도움을 주고받으려고 꾸린 조직이니 이 쏠림이 더 빨리, 더 세게
@@ -2834,7 +2844,7 @@ G사의 블로그에 개발 경험이 없는 피플팀 총무 담당자가 사�
 약속이 먼저 깨진다. 이런 달이 두 번 넘게 이어지면 코치 역할을 새로 청할
 때가 됐다는 신호다.</p>
 <p>신참 보조는 쏠림을 줄이는 장치이면서, 다음 코치를 길러 내는 장치다.
-Lave와 Wenger(1991)는 사람이 공동체에서 배우는 방식을 정당한 주변적
+<a class="cite" href="#ref-16">Lave와 Wenger(1991)</a>는 사람이 공동체에서 배우는 방식을 정당한 주변적
 참여라고 불렀다. 신참은 처음부터 핵심 일을 맡지 않는다. 대신 작지만
 진짜인 몫을 맡아 주변에서 일하며, 시간이 지나면서 중심으로 옮겨 간다.
 모임에서 신참 보조의 몫은 세 가지 정도로 잡는다. 문제를 낸 쪽의 환경에서
@@ -2865,11 +2875,12 @@ class="level2">
 <p>구성원이 되는 길은 셋을 열어 둔다. 첫째는 스스로 신청이다. 모임
 채널에 들어와 다음 정해진 모임 날에 오겠다고 알리면 구성원이 된다.
 심사나 자격 요건은 두지 않는다. 이 장에서 검증은 해결 기록의 확인자
-칸에서 하기로 했으니, 들어오는 문에서 따로 가를 이유가 적다. 둘째는
-초대다. 접수 양식에 담당자로, 해결 기록에 확인자로 이름을 올린 문제를 낸
-쪽 사람에게, 기록을 닫는 날 운영자가 한 번 청한다. 셋째는 추천이다.
-구성원이 같이 일하는 동료를 추천하면 운영자가 다음 모임 날짜와 함께
-안내를 보낸다.</p>
+칸에서 하기로 했으니, 들어오는 문에서 따로 가를 이유가 적다. 다만 첫
+모임에 오기 전에 소속 팀장과 팀장 협의 한 장(10장)을 채운다. 자격 심사가
+아니라 모임에 쓸 시간을 팀과 맞추는 일이다. 둘째는 초대다. 접수 양식에
+담당자로, 해결 기록에 확인자로 이름을 올린 문제를 낸 쪽 사람에게, 기록을
+닫는 날 운영자가 한 번 청한다. 셋째는 추천이다. 구성원이 같이 일하는
+동료를 추천하면 운영자가 다음 모임 날짜와 함께 안내를 보낸다.</p>
 <p>첫 참여 전에는 세 가지만 건넨다. 모임이 받는 문제와 돌려보내는 질문의
 정의(2장), 해결 기록 두세 건의 링크, 다음 정해진 모임 날짜다. 첫
 모임에서는 맡을 문제를 정할 때 신참 보조 자리를 한 번 권하고, 앞
@@ -3072,7 +3083,7 @@ community’s life can easily kill it.” 무거운 문서화 책임은 특히 �
 <h2>막힌 장면부터 적는다<a class="anchor" href="#ch010.xhtml_막힌-장면부터-적는다" aria-label="이 제목 주소">#</a></h2>
 <p>반 쪽 안에서 무엇을 가장 먼저 적을지에 단서를 주는 오래된 연구가
 있다.</p>
-<p>Brown과 Duguid(1991)는 복사기 수리 기사들을 관찰한 현장 연구를
+<p><a class="cite" href="#ref-17">Brown과 Duguid(1991)</a>는 복사기 수리 기사들을 관찰한 현장 연구를
 바탕으로, 회사가 문서로 정해 둔 공식 업무와 사람들이 실제로 하는 일
 사이에 간극이 있다고 썼다. 수리 기사들이 받은 매뉴얼은 고장마다 정해진
 진단 순서를 알려 주지만, 현장의 고장은 매뉴얼대로 나타나지 않는다.
@@ -3197,9 +3208,9 @@ warranty period”, 곧 30일 보증 기간을 정해 받는 팀과 기여하는
 proven successful.”이라고 했고, GitHub는 보증 기간을 6주로 바꿔 썼고,
 Microsoft는 이 패턴을 원칙으로 권한다. 기간의 길이는 곳마다 달랐고,
 기간을 정해 두었다는 점은 같았다.</p>
-<p>모임의 해결 기록에도 여섯째 칸으로 “보증 기간과 연락처”를 둔다(이
-책의 제안). 기본값은 30일이고, 문제의 크기에 따라 2주로 줄여도 좋다.
-보증 기간 안에 같은 문제가 다시 생기면 문제를 낸 쪽은 새로 접수하지 않고
+<p>모임의 해결 기록에도 6번 칸으로 “보증 기간과 연락처”를 둔다(이 책의
+제안). 기본값은 30일이고, 문제의 크기에 따라 2주로 줄여도 좋다. 보증
+기간 안에 같은 문제가 다시 생기면 문제를 낸 쪽은 새로 접수하지 않고
 기록에 적힌 연락처로 코치에게 바로 연락한다. 기간이 지나면 새 문제로
 접수한다. 연락처에는 코치와 함께 신참 보조나 확인자 가운데 한 사람을 더
 적어, 코치가 바쁠 때 닿을 길을 하나 더 둔다.</p>
@@ -3222,14 +3233,16 @@ Microsoft는 이 패턴을 원칙으로 권한다. 기간의 길이는 곳마다
 업무에 들어가면 누군가 그 권한을 관리하고, 토큰 같은 사용 비용을 내고,
 문서를 고치고, 쓸모가 없어지면 끈다. 이 일을 맡을 사람이 기록에 없으면
 해법은 만든 코치의 일로 남거나, 아무도 모르는 채 돌아가기 쉽다(이 책의
-추론). 그래서 여섯째 칸에 세 가지를 한 줄로 더한다(이 책의 제안). 운영
-주인은 보증이 끝난 뒤 권한과 문서를 맡을 문제를 낸 쪽 사람으로, 대개
-4장에서 정한 결과를 받을 사람이다. 드는 비용은 한 달 사용료나 토큰
-비용처럼 계속 드는 것의 어림과, 그 비용이 나갈 예산이다. 폐기 조건은
-언제 끌지다. “업무 시스템에 같은 기능이 들어오면”, “석 달 동안 아무도
-쓰지 않으면”처럼 적는다. 푼 사람은 이 한 줄을 결과를 받을 사람에게 물어
-옮겨 적고, 운영 주인이 아직 비어 있으면 기록은 닫되 보증 기간 안에 정해
-달라고 문제를 낸 쪽에 청한다.</p>
+추론). 그래서 6번 칸에 세 가지를 한 줄로 더한다(이 책의 제안). 6번 칸은
+보증과 연락처 한 줄, 주인·비용·폐기 조건 한 줄, 모두 두 줄을 넘기지
+않는다. 그래야 일곱 칸이 반 쪽 안에 들어간다. 운영 주인은 보증이 끝난 뒤
+권한과 문서를 맡을 문제를 낸 쪽 사람으로, 대개 4장에서 정한 결과를 받을
+사람이다. 드는 비용은 한 달 사용료나 토큰 비용처럼 계속 드는 것의
+어림과, 그 비용이 나갈 예산이다. 폐기 조건은 언제 끌지다. “업무 시스템에
+같은 기능이 들어오면”, “석 달 동안 아무도 쓰지 않으면”처럼 적는다. 푼
+사람은 이 한 줄을 결과를 받을 사람에게 물어 옮겨 적고, 운영 주인이 아직
+비어 있으면 기록은 닫되 보증 기간 안에 정해 달라고 문제를 낸 쪽에
+청한다.</p>
 </section>
 <section id="ch010.xhtml_보상은-활동량-대신-인정에-건다" class="level2">
 <h2>보상은 활동량 대신 인정에 건다<a class="anchor" href="#ch010.xhtml_보상은-활동량-대신-인정에-건다" aria-label="이 제목 주소">#</a></h2>
@@ -3239,12 +3252,12 @@ Microsoft는 이 패턴을 원칙으로 권한다. 기간의 길이는 곳마다
 많이 쓴 사람, 모임에 많이 나온 사람에게 상품권이나 포인트를 준다.
 직관적이고 공정해 보인다. 그런데 이 방식에는 오래된 경고가
 따라붙는다.</p>
-<p>Deci, Koestner, Ryan(1999)은 보상이 사람의 내적 동기에 어떤 영향을
+<p><a class="cite" href="#ref-18">Deci, Koestner, Ryan(1999)</a>은 보상이 사람의 내적 동기에 어떤 영향을
 주는지 다룬 실험 128개를 메타분석했다. 내적 동기는 주로 자유 선택
 행동으로 측정했다. 실험이 끝나 보상이 없어진 뒤에도 사람들이 그 과제를
 스스로 계속하는지를 봤다. 결과는 보상의 종류에 따라 갈렸다.</p>
 <p class="tcap"><b>표 6-1.</b> 보상 조건별 자유 선택 행동에 대한
-효과(Deci·Koestner·Ryan 1999)</p>
+효과(<a class="cite" href="#ref-18">Deci·Koestner·Ryan 1999</a>)</p>
 <div class="tbl"><table>
 <thead>
 <tr>
@@ -3289,7 +3302,7 @@ Microsoft는 이 패턴을 원칙으로 권한다. 기간의 길이는 곳마다
 방향이었다. 다만 이 결과는 실험실 과제를 중심으로 한 연구에서 나왔다.
 퍼즐 풀기 같은 과제와 직장의 보상 체계는 다르니, 이 숫자를 모임에 바로
 옮겨 적용해서는 안 된다. 방향을 참고할 근거로만 쓰자.</p>
-<p>방향을 보여 주는 또 하나의 고전이 있다. Gneezy와 Rustichini(2000)는
+<p>방향을 보여 주는 또 하나의 고전이 있다. <a class="cite" href="#ref-19">Gneezy와 Rustichini(2000)</a>는
 어린이집에서 부모가 아이를 늦게 데리러 오면 벌금을 물리기 시작했더니
 지각이 오히려 늘었고, 벌금을 없앤 뒤에도 줄지 않았다고 보고했다. 논문
 제목은 「A Fine Is a Price」, 벌금은 가격이라는 뜻이다. 보상과 반대인
@@ -3342,7 +3355,7 @@ Microsoft는 이 패턴을 원칙으로 권한다. 기간의 길이는 곳마다
 보상의 근거를 내 활동량에서 다른 사람에게 준 쓸모로 옮긴 셈이다. 물론 내
 경험 몇 가지와 실험실 메타분석을 같은 무게로 놓을 수는 없다. 둘이 같은
 쪽을 가리킨다는 정도로 읽어 주면 좋겠다.</p>
-<p>배지 연구도 비슷한 경고를 준다. Anderson 외(2013)는 Stack Overflow
+<p>배지 연구도 비슷한 경고를 준다. <a class="cite" href="#ref-20">Anderson 외(2013)</a>는 Stack Overflow
 같은 사이트의 배지를 분석해, 사람들이 배지 기준 바로 앞에서 활동을
 늘리고 활동의 종류까지 기준에 맞춰 바꾼다고 보고했다. 내가 전문가
 그룹에서 상을 나눠 뽑은 것도 상이 늘 받던 분에게만 돌아가는 쏠림을 겪고
@@ -3838,10 +3851,10 @@ alt="비 오는 창가 자리, 한 사람이 모니터 두 대 앞에서 키보�
 <section id="ch011.xhtml_넘길-곳과-사람이-맡을-몫" class="level2">
 <h2>넘길 곳과 사람이 맡을 몫<a class="anchor" href="#ch011.xhtml_넘길-곳과-사람이-맡을-몫" aria-label="이 제목 주소">#</a></h2>
 <p>넘기는 일 자체를 다룬 연구도 있다. 모델이 직접 답할지 사람에게
-넘길지를 함께 배우는 넘기기 학습(Madras 외 2018)은 넘겨받는 사람의
+넘길지를 함께 배우는 넘기기 학습(<a class="cite" href="#ref-23">Madras 외 2018</a>)은 넘겨받는 사람의
 판단까지 고려할 때 전체 정확도가 오른다고 보였다. 이 연구가 다룬 것은
-분류 모델이 판정을 사람에게 넘기는 상황이고, 이후 연구(Mozannar·Sontag
-2020)도 이 문제를 이어받았다. 사내 지원 봇을 직접 다룬 연구는 아니다.
+분류 모델이 판정을 사람에게 넘기는 상황이고, 이후 연구(<a class="cite" href="#ref-24">Mozannar·Sontag
+2020</a>)도 이 문제를 이어받았다. 사내 지원 봇을 직접 다룬 연구는 아니다.
 그래도 모임에 주는 시사점은 분명하다. 넘기는 쪽이 잘 넘기려면 넘겨받는
 쪽을 알아야 한다. 누가 어떤 문제에 강한지 모르는 봇은 아무리 정확해도
 엉뚱한 사람에게 넘긴다.</p>
@@ -4605,7 +4618,7 @@ class="level1"><span id="ch014.xhtml_장.-운영자가-지치기-전에-역할�
 다른 일에 마음이 갔다. 그런데 연구 쪽에서 보면 그림이 조금 다르다.</p>
 <p>직원 273명을 추적한 연구에서, 조직의 지원을 낮게 느끼는 사람일수록
 동료를 돕는 행동이 피로로 더 강하게 이어졌고, 그 피로는 이후의 돕는
-행동을 줄였다(Bolino 외 2015). 연구자들은 이것을 시민행동 피로라고
+행동을 줄였다(<a class="cite" href="#ref-25">Bolino 외 2015</a>). 연구자들은 이것을 시민행동 피로라고
 불렀다. 맡은 직무 밖에서 동료와 조직을 돕는 행동, 그러니까 모임 운영이나
 동료의 문제를 대신 풀어 주는 일과 같은 종류의 행동이 사람을 지치게 만들
 수 있고, 그 정도는 조직이 자기 수고를 알아준다고 느끼는지에 따라
@@ -4882,7 +4895,8 @@ Committer 패턴이 역할을 맡길 때 내려오는 절차까지 적어 두었
 한 사람이 빠져도 다른 한 사람이 모임을 열 수 있게 처음부터 둘로
 둔다</li>
 <li><strong>접수 확인 담당 1명(월 단위 교대):</strong> 3장의 접수 표시를
-보낸다. 한 달씩 돌아가며 맡으니 한 사람이 창구에 묶이지 않는다</li>
+보내고, 처음 온 팀의 준비 보조(4장, 한 달 2건까지)를 맡는다. 한 달씩
+돌아가며 맡으니 한 사람이 창구에 묶이지 않는다</li>
 <li><strong>기록 담당 1명:</strong> 6장의 해결 기록이 모였는지 확인하고
 모임 자료와 다음 달 계획을 남긴다</li>
 <li><strong>소그룹장(필요할 때):</strong> 분야별 소모임을 맡는다. 앞
@@ -5352,7 +5366,7 @@ GitHub의 사내 AI 챔피언 안내 글(2025년 8월)은 주당 최소 30~60분
 말하지 않는다. 대신 활동비를 설계할 때 갈리는 지점이 하나 있다.</p>
 <p>동기 연구에서 나온 이야기부터 보자. 돈이나 처벌 같은 외부 개입은 내재
 동기를 밀어낼 수도 있고, 조건에 따라서는 오히려 북돋울 수도
-있다(Frey·Jegen 2001). 6장에서 본 Deci 외의 메타분석에서는 참여나 완수에
+있다(<a class="cite" href="#ref-26">Frey·Jegen 2001</a>). 6장에서 본 Deci 외의 메타분석에서는 참여나 완수에
 거는 보상이 자유 선택 행동을 줄이는 쪽으로, 말로 하는 인정은 늘리는
 쪽으로 나왔다. 이 두 결과를 겹쳐 그 조건을 “통제로 받아들여지는가,
 지지로 받아들여지는가”로 나눠 읽는 것은 이 책의 해석이다. 9장의 시민행동
@@ -5759,7 +5773,7 @@ part, to prevent proliferation of working groups.” 후원자를 두는 이유
 일이다. 후원자는 이 둘을 막는 자리에 선다(이 책의 제안).</p>
 <p>밀어 주는 쪽의 근거도 있다. 다국적 광업 회사의 사내 실천 공동체
 32개를 조사한 연구에서, 회사가 중요한 과제를 맡긴 공동체가 그렇지 않은
-공동체보다 더 효과적이었다(Kirkman 외 2011). 같은 연구는 공동체 밖에서
+공동체보다 더 효과적이었다(<a class="cite" href="#ref-27">Kirkman 외 2011</a>). 같은 연구는 공동체 밖에서
 공동체를 돕는 관리자가 공동체의 임파워먼트를 높였고, 구성원의 일이 서로
 깊이 얽혀 있을수록 그 효과가 컸다고 보고했다. 이 연구를 모임에 옮기면
 후원의 모양이 하나 더 보인다(이 책의 추론). 예산과 공지에 더해 중요한
@@ -5778,7 +5792,7 @@ part, to prevent proliferation of working groups.” 후원자를 두는 이유
 이런 일이 생겼을 때 운영자가 누구에게 어떤 경로로 알리는지를 적는다.</p>
 <p>여러 다국적 조직의 실천 공동체 47개를 조사한 연구는 최고경영진이
 후원자를 통해 공동체의 모범 사례 개발을 감독하고 북돋는 세 가지 장치를
-찾았다(Borzillo 2009). 이 책이 확인한 초록에는 세 장치 각각의 내용이
+찾았다(<a class="cite" href="#ref-28">Borzillo 2009</a>). 이 책이 확인한 초록에는 세 장치 각각의 내용이
 나오지 않아 여기서 풀지 않는다. 후원자를 경영진과 공동체 사이에 두는
 구조 자체는 GitLab의 규칙과 같은 방향이다.</p>
 <p>그런데 “중요한 문제를 맡긴다”와 “과제를 내려보낸다”는 어떻게 다를까?
@@ -5822,12 +5836,12 @@ part, to prevent proliferation of working groups.” 후원자를 두는 이유
 <tr>
 <td>할 일에 더할 것</td>
 <td>중요한 문제를 창구를 거쳐 맡긴다</td>
-<td>Kirkman 외 2011(초록 기준), 형태는 이 책의 제안</td>
+<td><a class="cite" href="#ref-27">Kirkman 외 2011</a>(초록 기준), 형태는 이 책의 제안</td>
 </tr>
 <tr>
 <td>하지 않을 일 1</td>
 <td>참여를 의무로 만들지 않는다</td>
-<td>Wenger &amp; Snyder 2000, Thompson 2005(요지), 이 책의 제안</td>
+<td><a class="cite" href="#ref-4">Wenger &amp; Snyder 2000</a>, <a class="cite" href="#ref-6">Thompson 2005</a>(요지), 이 책의 제안</td>
 </tr>
 <tr>
 <td>하지 않을 일 2</td>
@@ -5848,12 +5862,12 @@ part, to prevent proliferation of working groups.” 후원자를 두는 이유
 <p>경영진이 밀어붙여 형식화된 사내 커뮤니티를 겪은 사람의 1인칭 공개
 증언은 찾지 못했다. 그래서 이 절은 연구 쪽의 경고와, 모임과는 결이 다른
 공개 사례 두 개로 선을 그어 본다.</p>
-<p>연구 쪽부터 보자. Wenger와 Snyder(2000)는 실천 공동체가 스스로
+<p>연구 쪽부터 보자. <a class="cite" href="#ref-4">Wenger와 Snyder(2000)</a>는 실천 공동체가 스스로
 조직되기 때문에 감독과 간섭에 잘 맞지 않으며, 관리자가 할 일은 공동체를
 명령으로 만드는 것이 아니라 사람을 모으고 기반을 대고 그 가치를 다른
 방식으로 측정하는 것이라고 썼다. 실천 공동체에 대한 조직의 구조적
 개입에는 하한과 상한이 있고, 구조가 너무 많으면 공동체가 무너질 수
-있다는 연구도 있다(Thompson 2005). 그리고 Cox(2005)는 2002년 책이 실천
+있다는 연구도 있다(<a class="cite" href="#ref-6">Thompson 2005</a>). 그리고 <a class="cite" href="#ref-29">Cox(2005)</a>는 2002년 책이 실천
 공동체 개념을 관리주의 쪽으로 옮겨 놓았다고 비판했다. 셋을 겹치면
 경영진의 개입에는 바닥과 천장이 함께 있다는 그림이 나온다. 개입이 없으면
 공동체는 기반이 없어 흩어지고, 개입이 지나치면 공동체는 관리 대상이 되어
@@ -6786,9 +6800,10 @@ class="level2"><span id="ch020.xhtml_부록-a.-이-책의-도구-12개를-한-�
 <tr>
 <td>4장</td>
 <td>우선순위 기준표</td>
-<td>접수 확인 담당(분류), 운영자(갱신)</td>
-<td>분류 1건 2분, 갱신 20분</td>
-<td>분류는 문제마다, 갱신은 분기 1회</td>
+<td>접수 확인 담당(분류·준비 보조), 운영자(갱신)</td>
+<td>분류 1건 2분, 준비 보조 1건 10분, 갱신 20분</td>
+<td>분류는 문제마다, 준비 보조는 처음 온 팀마다(월 2건까지), 갱신은 분기
+1회</td>
 </tr>
 <tr>
 <td>5장</td>
@@ -6920,6 +6935,13 @@ class="level2"><span id="ch020.xhtml_부록-a.-이-책의-도구-12개를-한-�
 </tr>
 <tr>
 <td>우선순위 기준표(4장)</td>
+<td>접수 확인 담당</td>
+<td>처음 온 팀 준비 보조 10분 × 2건(상한)</td>
+<td>20</td>
+<td></td>
+</tr>
+<tr>
+<td>우선순위 기준표(4장)</td>
 <td>운영자</td>
 <td>갱신 20분 ÷ 3</td>
 <td>약 6.7</td>
@@ -7001,9 +7023,9 @@ class="level2"><span id="ch020.xhtml_부록-a.-이-책의-도구-12개를-한-�
 <ul>
 <li><strong>운영자:</strong> 약 75분(봇이 있으면 약 88분).
 1·2·4(갱신)·5·8·11·12장의 합이다</li>
-<li><strong>접수 확인 담당:</strong> 50분. 접수 확인 30분과 분류
-20분이다. 월 교대이니 한 사람이 이 시간을 내는 것은 교대 주기에 한
-번이다</li>
+<li><strong>접수 확인 담당:</strong> 70분. 접수 확인 30분, 분류 20분,
+처음 온 팀 준비 보조 20분(한 달 2건 상한)이다. 월 교대이니 한 사람이 이
+시간을 내는 것은 교대 주기에 한 번이다</li>
 <li><strong>주인·퍼실리테이터:</strong> 10분(역할 나눔표 점검을 함께
 쓰는 시간)</li>
 <li><strong>팀장:</strong> 약 13분(팀원 2명 기준)</li>
@@ -7052,8 +7074,12 @@ class="level2"><span id="ch020.xhtml_부록-a.-이-책의-도구-12개를-한-�
 나눠 20분으로 잡는다. 합하면 75 + 90 + 20 = 약 185분, 곧 한 달 3시간
 남짓이다(봇이 있으면 88 + 90 + 20 = 약 198분). 운영자가 모든 모임을 직접
 진행한다는 가정이고, 퍼실리테이터가 진행을 나눠 맡으면 그만큼 줄어든다.
-문제를 실제로 푸는 시간, 처음 온 팀의 준비 보조(4장)와 구성원 초대·추천
-안내(5장)는 본문에 길이를 정하지 않아 넣지 않았다.</p>
+문제를 실제로 푸는 시간과 구성원 초대·추천 안내(5장)는 본문에 길이를
+정하지 않아 넣지 않았다. 접수 확인 담당의 70분도 넣지 않았다. 9장의
+규칙대로 한 사람이 역할 두 개를 맡지 않는다면 운영자는 접수 확인 담당을
+겸하지 않기 때문이다. 사람이 모자라 운영자가 접수 확인 담당까지 맡는
+달에는 75 + 90 + 20 + 70 = 약 255분(봇이 있으면 약 268분)이 된다. 그런
+달이 석 달 넘게 이어지면 9장의 소진 신호로 읽자(이 책의 추론).</p>
 </section>
 </section>
 <section id="appendix-b"
@@ -7136,7 +7162,7 @@ class="level3">
 [1차] 회사·기관·프로젝트가 직접 낸 문서와 글, [2차] 언론과 뉴스레터,
 [커뮤니티] 개인 블로그와 토론 글이다. 웹 자료는 2026년 12월에 열람했다.
 원제를 확인하지 못한 웹 글은 내용을 한국어로 적었다.</p>
-<p class="cite-how"><b>인용하는 법</b><br />김상기, 『AI 시대, 커뮤니티에 대해 말하다: 질문은 AI에게 맡기고 문제는 함께 푸는 사내 모임 만들기』, v1.2.0, 2026-12-07. <a href="https://ksangki.github.io/ai-community/" rel="noopener noreferrer" target="_blank">https://ksangki.github.io/ai-community/</a><br />장을 가리킬 때는 주소 끝에 <code>#ch03</code>처럼 장 번호를 붙이고, 참고문헌 항목은 <code>#ref-20</code>처럼 번호를 붙인다.</p>
+<p class="cite-how"><b>인용하는 법</b><br />김상기, 『AI 시대, 커뮤니티에 대해 말하다: 질문은 AI에게 맡기고 문제는 함께 푸는 사내 모임 만들기』, v1.2.1, 2026-12-07. <a href="https://ksangki.github.io/ai-community/" rel="noopener noreferrer" target="_blank">https://ksangki.github.io/ai-community/</a><br />장을 가리킬 때는 주소 끝에 <code>#ch03</code>처럼 장 번호를 붙이고, 참고문헌 항목은 <code>#ref-20</code>처럼 번호를 붙인다.</p>
 <section id="ch020.xhtml_c-1.-논문과-학술서" class="level3">
 <h3>C-1. 논문과 학술서<a class="anchor" href="#ch020.xhtml_c-1.-논문과-학술서" aria-label="이 제목 주소">#</a></h3>
 <ol type="1">
@@ -7488,7 +7514,7 @@ href="https://ksangki.vercel.app" rel="noopener noreferrer" target="_blank">ksan
 <h2>판권<a class="anchor" href="#colophon" aria-label="이 제목 주소">#</a></h2>
 <p><strong>AI 시대, 커뮤니티에 대해 말하다: 질문은 AI에게 맡기고 문제는
 함께 푸는 사내 모임 만들기</strong></p>
-<p><strong>판본:</strong> v1.2.0 <strong>발행일:</strong> 2026-12-07
+<p><strong>판본:</strong> v1.2.1 <strong>발행일:</strong> 2026-12-07
 <strong>저자:</strong> 김상기 <strong>식별자:</strong>
 urn:uuid:d08053f8-74bb-4629-a83e-fa20ed4ae409</p>
 <p><strong>판 이력:</strong> v1.0.0(2026-12-06) 초판. v1.1.0(2026-12-06)
@@ -7498,7 +7524,9 @@ Codex 교차 검토 반영: Deci 외·Bayus 해석, 도구 사이 규칙(응답
 v1.2.0(2026-12-07) 외부 독자 의견 반영: 장 첫 줄 안내문, 4장 처음 온
 팀을 위한 칸, 5장 구성원이 되는 길, 6장 해결 기록의 보증 뒤
 주인·비용·폐기 조건, 본문 인용 저자-연도 통일, 부록 A 운영자 총 부하
-어림.</p>
+어림. v1.2.1(2026-12-07) 외부 독자 2차 의견 반영: 5장 첫 모임 전 팀장
+협의, 처음 온 팀 준비 보조의 담당과 시간(3·4·9장, 부록 A), 4장 분기
+우선권 회신 예시, 6장 6번 칸 두 줄 상한, 부록 A 접수 확인 담당 70분.</p>
 <section id="ch020.xhtml_제작-고지" class="level3">
 <h3>제작 고지<a class="anchor" href="#ch020.xhtml_제작-고지" aria-label="이 제목 주소">#</a></h3>
 <p>저자는 이 책의 주제(AI 이후 사내 문제 해결 모임의 운영 설계)와 독자의
