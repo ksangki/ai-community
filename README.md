@@ -5,7 +5,7 @@
 ## 읽기
 
 - **웹 버전**: [ksangki.github.io/ai-community](https://ksangki.github.io/ai-community/)
-- **EPUB**: [v1.3.1 다운로드](epub/AI-시대,-커뮤니티에-대해-말하다-v1.3.1.epub) · [v1.3.0](epub/AI-시대,-커뮤니티에-대해-말하다-v1.3.0.epub) · [v1.2.1](epub/AI-시대,-커뮤니티에-대해-말하다-v1.2.1.epub) · [v1.2.0](epub/AI-시대,-커뮤니티에-대해-말하다-v1.2.0.epub) · [v1.1.0](epub/AI-시대,-커뮤니티에-대해-말하다-v1.1.0.epub)
+- **EPUB**: [v1.3.2 다운로드](epub/AI-시대,-커뮤니티에-대해-말하다-v1.3.2.epub) · [v1.3.1](epub/AI-시대,-커뮤니티에-대해-말하다-v1.3.1.epub) · [v1.3.0](epub/AI-시대,-커뮤니티에-대해-말하다-v1.3.0.epub) · [v1.2.1](epub/AI-시대,-커뮤니티에-대해-말하다-v1.2.1.epub) · [v1.2.0](epub/AI-시대,-커뮤니티에-대해-말하다-v1.2.0.epub) · [v1.1.0](epub/AI-시대,-커뮤니티에-대해-말하다-v1.1.0.epub)
 - **발표자료**: [1시간 발표, 40장](https://ksangki.github.io/ai-community/presentation/)
 - **오프닝 영상**: [90초, 내레이션](media/opening.mp4)
 - **발표 영상**: [12분, 발표자료 요약](media/talk.mp4) · [자막](media/talk.vtt)
