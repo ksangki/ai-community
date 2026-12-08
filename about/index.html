@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="ko">
+<head><meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" /><title>책 소개 · AI 시대, 커뮤니티에 대해 말하다</title><meta name="description" content="사내 AI 커뮤니티 운영자와 AX 추진 조직, 팀장·임원·HR을 위한 사내 문제 해결 모임 운영 설계서. 짧은 질문은 AI 도구로 돌려보내고 중간 크기 문제를 받는 창구와 접수 양식, 공개한 우선순위 기준, 코치 역할 매칭, 반 쪽짜리 해결 기록, 봇의 넘김 경로, 정해진 날의 리듬, 역할 나누기, 팀장 협의와 후원자 역할, 첫 석 달 점검까지 4부 12장과 도구 12개로 정리했다." /><link rel="canonical" href="https://ksangki.github.io/ai-community/about/" /><meta property="og:image" content="https://ksangki.github.io/ai-community/cover.png" /><meta property="og:title" content="책 소개 · AI 시대, 커뮤니티에 대해 말하다: 질문은 AI에게 맡기고 문제는 함께 푸는 사내 모임 만들기" /><script>try{var t=localStorage.getItem('book-theme');if(t==='dark'||t==='light')document.documentElement.setAttribute('data-theme',t)}catch(e){}</script><style>
+:root{--bg:#fbfaf7;--text:#1b2430;--muted:#5f6b78;--line:#e1e4e8;--accent:#9a6b1c;--panel:#f1f3f5;--code:#eef1f4}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#111a24;--text:#e8ecf0;--muted:#9aa6b2;--line:#2c3a4a;--accent:#e3b35a;--panel:#18232f;--code:#1c2835}}
+:root[data-theme="dark"]{--bg:#111a24;--text:#e8ecf0;--muted:#9aa6b2;--line:#2c3a4a;--accent:#e3b35a;--panel:#18232f;--code:#1c2835}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--text);margin:0 auto;max-width:820px;padding:24px 16px 80px;
+ font-family:'Pretendard','Apple SD Gothic Neo','Noto Sans KR',sans-serif;font-size:17px;line-height:1.85;word-break:keep-all;overflow-wrap:anywhere}
+h1,h2,h3{line-height:1.35;text-wrap:balance}
+h1{font-size:1.9rem;margin-top:3.2rem;border-bottom:2px solid var(--accent);padding-bottom:.4rem}
+h2{font-size:1.35rem;margin-top:2.4rem} h3{font-size:1.1rem}
+a{color:var(--accent)} blockquote{margin:1.2rem 0;padding:.6rem 1rem;border-left:4px solid var(--accent);background:var(--panel);color:var(--text)}
+.tbl{overflow-x:auto;margin:1.6rem 0 .4rem;border:1px solid var(--line);border-radius:10px}
+table{border-collapse:collapse;width:100%;font-size:.9rem;line-height:1.6}
+th,td{border-bottom:1px solid var(--line);padding:.55rem .75rem;vertical-align:top;text-align:left}
+th{background:var(--panel);font-weight:700;white-space:nowrap} tbody tr:nth-child(even) td{background:color-mix(in srgb,var(--panel) 45%,transparent)}
+tbody tr:last-child td{border-bottom:0}
+th,td{overflow-wrap:break-word} td{min-width:6.5em}
+p.tcap{color:var(--muted);font-size:.88rem;text-align:center;margin:.3rem 0 1.8rem} p.tcap b,figcaption b{color:var(--accent)}
+img,svg{max-width:100%;height:auto} figure{margin:2rem 0;text-align:center}
+figure img{display:block;margin:0 auto;border-radius:10px;border:1px solid var(--line);background:#fbf7f2}
+figcaption{color:var(--muted);font-size:.88rem;margin-top:.6rem}
+code{background:var(--code);padding:.1em .3em;border-radius:4px} pre{background:var(--code);padding:1rem;overflow-x:auto}
+hr{border:0;border-top:1px solid var(--line);margin:2.4rem 0}
+.cover-hero{text-align:center;margin:8px 0 32px} .cover-hero img{max-width:320px;width:70%;border-radius:10px;box-shadow:0 12px 32px rgba(0,0,0,.25)}
+.dl{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin:16px 0 8px;font-size:.95rem}
+.dl a{border:1px solid var(--accent);padding:.35rem .9rem;border-radius:999px;text-decoration:none}
+.hero-info{text-align:center} .hero-title{font-size:1.7rem;font-weight:800;line-height:1.3;margin:18px 0 4px} .hero-sub{color:var(--muted);margin:0 0 6px;font-size:1.02rem}
+.hero-meta{color:var(--muted);font-size:.88rem;margin:0 0 10px} .hero-note{font-size:.9rem;margin:0 0 6px}
+@media (min-width:760px){.cover-hero{display:grid;grid-template-columns:260px 1fr;gap:32px;align-items:center;text-align:left}.cover-hero img{width:100%}.hero-info{text-align:left}.hero-info .dl{justify-content:flex-start}.hero-title{margin-top:0}}
+.paths{margin:14px 0 4px} .paths-h{font-size:.85rem;color:var(--muted);margin:0 0 6px;font-weight:700}
+.path-tabs{display:flex;flex-wrap:wrap;gap:8px} details.path{flex:1 1 100%} details.path>summary{cursor:pointer;display:inline-block;border:1px solid var(--line);background:var(--panel);border-radius:8px;padding:.3rem .8rem;font-size:.92rem;list-style:none}
+details.path[open]>summary{border-color:var(--accent);color:var(--accent)} details.path ol{text-align:left;margin:.5rem 0 .2rem;padding-left:1.4rem;font-size:.92rem;line-height:1.6}
+details.changelog{margin-top:10px;font-size:.88rem;color:var(--muted)} details.changelog summary{cursor:pointer} details.changelog ul{margin:.4rem 0;padding-left:1.2rem;line-height:1.6}
+details.toc-part>summary{cursor:pointer} details.toc-part>ul{margin-top:.2rem}
+.web-video{margin:0 0 32px} .web-video video{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:10px;background:#000}
+</style><style>.about-cover{float:right;width:150px;margin:0 0 16px 20px;border-radius:8px;box-shadow:0 8px 20px rgba(0,0,0,.2)}@media (max-width:560px){.about-cover{float:none;display:block;margin:0 auto 16px}}h1{margin-top:1rem}</style></head>
+<body>
+<p class="dl" style="justify-content:flex-start"><a href="../">웹에서 읽기</a><a href="../epub/AI-시대,-커뮤니티에-대해-말하다-v1.3.0.epub">EPUB 내려받기</a><a href="../presentation/">발표자료</a></p><img class="about-cover" src="../cover.png" alt="AI 시대, 커뮤니티에 대해 말하다 표지" />
+<h1 id="ai-시대-커뮤니티에-대해-말하다">AI 시대, 커뮤니티에 대해
+말하다</h1>
+<blockquote>
+<p>질문은 AI에게 맡기고 문제는 함께 푸는 사내 모임 만들기. 짧은 질문은
+AI 도구로 돌려보내고, 회사 안에서 며칠째 풀리지 않는 중간 크기 문제를
+받는 사내 문제 해결 모임의 운영 설계서다.</p>
+</blockquote>
+<ul>
+<li><strong>저자:</strong> 김상기</li>
+<li><strong>버전:</strong> v1.3.0</li>
+<li><strong>발행일:</strong> 2026-12-08</li>
+<li><strong>언어:</strong> 한국어</li>
+<li><strong>라이선스:</strong> CC BY-NC-SA 4.0</li>
+<li><strong>분량:</strong> 4부 12장(서문·맺음말·부록 A~C) / 서문부터
+맺음말까지 약 17만 8천 자(공백 포함)</li>
+</ul>
+<h2 id="이-책은-무엇인가">이 책은 무엇인가</h2>
+<p>쉬운 질문은 이제 AI 도구로 간다. Stack Exchange API로 2026년 12월
+6일에 조회한 Stack Overflow의 2026년 11월 질문 수는 822건이었다. 그래도
+회사 안에는 며칠째 아무 데서도 풀리지 않는 회사 고유의 문제가 남는다.
+회사의 시스템과 데이터, 권한, 맥락이 얽힌 문제다. 이 책은 사내 AI
+커뮤니티를 기술을 나누는 모임이 아니라 그런 중간 크기 문제를 함께 푸는
+문제 해결 모임으로 다시 짜는 법을 다룬다.</p>
+<p>출발점은 사내 연구 지식 공유 모임과 외부 개발자 커뮤니티를 운영하다
+2026년 11월 말 문을 닫은 저자가, AI 문제 해결 모임을 준비하던 분들과의
+인터뷰에서 남긴 질문 넷이다. 1부는 묻는 곳이 바뀐 뒤 사내 커뮤니티에
+남은 일과 모임이 받을 문제의 크기를 정한다. 2부는 문제 한 건이 접수,
+선별, 매칭, 해결 기록, 봇의 넘김을 지나는 길을 따라간다. 3부는 정해진
+날의 리듬과 운영자 역할 나누기를, 4부는 팀장이 시간을 내주는 조건,
+경영진의 후원과 동원의 선, 첫 석 달을 다룬다.</p>
+<p>공개된 연구와 운영 문서, 실무자 기록, 저자의 운영 경험으로 썼다.
+근거가 받치는 문장과 「이 책의 추론」·「이 책의 제안」·「이 책의
+계산」을 문장 단위로 나눴고, 공개 근거가 비어 있는 곳은 장 안에
+빈칸이라고 적었다. 장마다 다음 주에 쓸 도구를 하나씩 붙였다. 12개를 모두
+써도 운영자의 한 달 작성 시간은 봇 없이 약 75분(봇을 쓰면 약 88분)이고,
+정해진 모임과 판정 회의까지 더한 운영자의 한 달 총 부하는 약 185분(봇을
+쓰면 약 198분)이라는 계산이 부록에 있다(둘 다 측정값이 아니다).</p>
+<h2 id="남은-질문-넷과-이-책의-답">남은 질문 넷과 이 책의 답</h2>
+<p><strong>1. 문제를 어디서 받고, 무엇부터, 얼마나 빨리 다룰까
+(3·4장)</strong></p>
+<p>창구는 하나로 모으고, 문제는 7문항 양식으로 받는다. 회신은 두 단계로
+약속한다. 문제가 들어오면 2영업일 안에 받았다는 접수 표시를 보내고(노력
+목표), 다음 정해진 모임 날까지 맡을 사람의 이름이나 돌려보내는 이유와 더
+나은 행선지를 보낸다. 무엇부터 풀지는 미리 공개한 우선순위 기준 넷으로
+정한다. 처음 온 팀을 위한 준비 보조와 분기 우선권도 그 기준표 안에 두고,
+문제를 낸 쪽이 맡을 몫(데이터·담당자·검증자)도 함께 밝힌다. 짧은 질문은
+AI 도구나 기존 채널로 돌려보내고, 혼자 며칠째 막힌 중간 크기 문제를
+받는다.</p>
+<p><strong>2. 문제를 푼 사람을 어떻게 확인하고, 기록하고, 인정할까
+(5·6장)</strong></p>
+<p>이 책은 검증된 전문가를 대신 풀어 주는 사람이 아니라 남이 풀도록 돕는
+코치로 정의한다. 금방 낡는 전문가 목록 대신 매칭 카드로 코치를 찾고, 한
+사람이 동시에 맡는 건수에 상한을 둔다. 문제를 낸 사람이 신참 보조를 거쳐
+코치로 자라는 길도 둔다. 검증은 해결 기록의 확인자 칸에 쌓인다. 반
+쪽짜리 해결 기록에는 확인한 사람과 달라진 것, 그리고 보증 뒤에 만든 것을
+맡을 운영 주인·비용·폐기 조건을 남긴다. 보상은 활동량이 아니라 인정에
+건다.</p>
+<p><strong>3. 본업과 부딪히는 시간, 활동비, 성과 인정은 누가 정할까
+(10장)</strong></p>
+<p>팀원이 모임에 쓰는 시간은 팀이 돌려받을 것과 함께 정한다. 팀이
+돌려받는 것은 묵은 문제를 모임 창구에 올릴 자리, 팀원의 기여를 소속
+리더가 보는 자리, 팀원이 맡는 건수의 상한, 팀원이 들고 오는 해결 기록과
+사람 지도다(이 책의 제안). 첫 모임 전에는 소속 팀장과 팀장 협의 한 장을
+채워 모임에 쓸 시간을 맞춘다. 활동비, 평가 반영, 근로시간 판단은 공개
+근거가 없어 이 책이 기준을 내놓지 않는다. 대신 누가 정할 사안인지
+가리고, 팀장·HR·노무·재무에게 들고 갈 질문 열 개로 정리했다.</p>
+<p><strong>4. 운영자 한 사람의 헌신에 기대지 않으려면 (9·11장, 8장의
+리듬)</strong></p>
+<p>운영자가 지치기 전에 한 사람에게 몰린 일을 접수 확인 담당 같은 역할로
+나누고, 후임을 미리 지명한다. 모임은 정해진 날에 열어 잊히지 않게 하고,
+안건이 없으면 쉰다. 경영진은 모임을 해도 된다고 알리되 참여를 시키지
+않는다. 후원자 역할을 정의하고, 모임이 어느 부서의 소유이며 어떤
+목적들과 이어지는지 정해 둔다.</p>
+<h2 id="누구를-위한-책인가">누구를 위한 책인가</h2>
+<ul>
+<li>사내 AI 커뮤니티를 맡았는데 기술 공유 모임으로는 사람이 모이지 않고,
+팀장은 시간을 내주지 않는 모임 운영자·사내 커뮤니티 담당</li>
+<li>사내 봇과 에이전트를 앞에 세우면서 사람에게 넘길 길을 함께 설계해야
+하는 AX 추진 조직</li>
+<li>팀원이 모임에 시간을 쓰면 팀이 무엇을 돌려받는지 알고 싶은 팀장</li>
+<li>모임을 후원하되 참여를 동원으로 바꾸지 않을 선을 정해야 하는
+임원·HR·노무 담당</li>
+<li>며칠째 막힌 문제를 들고 모임을 찾을 실무자, 그리고 그 문제를 함께 풀
+참여자</li>
+</ul>
+<p>사내 커뮤니티나 교육, AX 추진을 한 번이라도 맡아 본 독자를 상정했고,
+개발 지식을 깊게 전제하지 않는다. 역할마다 읽을 장이 다르다. 서문의
+「어디서 시작할까」와 웹판의 역할별 읽기 코스가 순서를 안내한다.</p>
+<h2 id="무엇을-얻게-되는가">무엇을 얻게 되는가</h2>
+<ul>
+<li>우리 회사에서 질문이 가는 곳을 그린 질문 흐름 지도와, 받을 문제와
+돌려보낼 질문을 가르는 정의 한 장</li>
+<li>다음 주에 열 수 있는 창구 하나, 7문항 접수 양식, 본업이 따로 있는
+사람들이 지킬 수 있는 두 단계 응답 약속</li>
+<li>미리 공개할 우선순위 기준 넷과, 문제를 낸 쪽이 맡을 몫, 처음 온 팀이
+밀리지 않게 하는 칸</li>
+<li>전문가 목록 대신 쓰는 매칭 카드, 이 책이 정의하는 "검증된 전문가",
+몇 사람에게 쏠리지 않게 하는 부하 상한 규칙, 문제를 낸 사람이 신참
+보조를 거쳐 코치로 자라는 길</li>
+<li>확인한 사람과 달라진 것, 보증 뒤의 운영 주인·비용·폐기 조건을 남기는
+반 쪽짜리 해결 기록 양식, 보상을 활동량 대신 인정에 거는 이유</li>
+<li>봇이 모를 때 맥락과 함께 모임으로 넘기는 넘김 경로 설계표</li>
+<li>한 달 리듬 계획과 모임 지표 네 줄, 운영자가 지치기 전에 쓰는 역할
+나눔표와 후임 지명 규칙</li>
+<li>팀장에게 보일 교환 구조와 팀장·HR·노무에게 들고 갈 질문 열 개,
+후원자 역할 정의서, 첫 석 달 점검표</li>
+</ul>
+<h2 id="차례">차례</h2>
+<ul>
+<li>서문. 문을 닫은 커뮤니티와 남은 질문 넷</li>
+<li>1부. 묻는 곳이 바뀐 뒤의 사내 커뮤니티
+<ol type="1">
+<li>쉬운 질문은 AI에게 가고 회사 고유의 문제가 사내에 남는다: 사내
+커뮤니티가 해 오던 일 가운데 무엇이 AI 도구로 옮겨 갔고, 그 설명이
+어디까지 증명됐는지 본다</li>
+<li>문제 해결 모임은 혼자 풀기 버거운 문제를 받는다: 모임을 중간 크기
+문제를 받는 곳으로 정의하고, 한 목적에 묶인 커뮤니티가 왜 끊기는지
+짚는다</li>
+</ol></li>
+<li>2부. 문제 한 건이 지나가는 길 3. 문제는 한 창구에서 받고 받았다는
+답부터 보낸다: 지원 조직의 장치에서 빌려 올 것과 빌려 오지 않을 것을
+가르고 접수 양식을 만든다 4. 무엇부터 풀지는 미리 공개한 기준으로
+정한다: 선별 기준을 먼저 공개하고, 선별 뒤 후속 주인과 문제를 낸 쪽의
+몫을 정한다 5. 검증된 전문가는 남이 풀도록 돕는 사람이다: 금방 낡는
+전문가 목록 대신 코치를 찾는 매칭과, 해결 기록의 확인자 칸으로 하는
+검증, 구성원이 들어와 코치로 자라는 길을 다룬다 6. 해결 기록에는 확인한
+사람과 달라진 것을 남긴다: 가벼운 기록 양식과 30일 보증 칸, 보증 뒤에
+만든 것을 맡을 주인, 활동량이 아닌 인정에 거는 보상을 다룬다 7.
+에이전트를 앞에 세우면 사람에게 넘길 길도 함께 낸다: 1차 응답 봇이 모를
+때 맥락을 담아 모임으로 넘기고 사람의 답을 기록으로 거두는 경로를
+설계한다</li>
+<li>3부. 모임을 오래 돌리는 구조 8. 모임은 정해진 날에 열어야 잊히지
+않는다: 한 달 리듬과 짧은 형식, 안건이 없으면 쉬는 규칙, 모임에서만 볼
+수 있는 지표를 다룬다 9. 운영자가 지치기 전에 역할을 나눠 둔다: 운영자
+한 사람에게 몰린 일을 역할로 나누고 후임을 미리 지명한다</li>
+<li>4부. 시간을 내주는 쪽의 결정과 출범 10. 팀원이 모임에 쓰는 시간은
+팀이 돌려받을 것과 함께 정한다: 팀과 모임이 주고받는 것을 보이고,
+팀장·HR·노무·재무에 들고 갈 질문을 정리한다 11. 경영진은 해도 된다고
+알리되 참여를 시키지 않는다: 후원자 역할을 정의하고, 신호가 동원으로
+넘어가는 지점을 짚는다 12. 첫 석 달은 사람보다 문제를 먼저 모은다: 출범
+전 4주와 1·2·3개월 차 계획, 석 달 끝 판정 기준을 세운다</li>
+<li>맺음말. 꼭 필요해서 하는 일부터</li>
+<li>부록 A. 이 책의 도구 12개를 한 달에 쓰는 시간 / 부록 B.
+팀장·HR·노무에게 가져갈 질문 / 부록 C. 참고문헌</li>
+</ul>
+<h2 id="이-책의-한계">이 책의 한계</h2>
+<p>이 책이 끝내 채우지 못한 빈칸이 셋 있다. 자발로 꾸린 모임이 문제를
+받고 응답 시간을 약속한 공개 사례, 모임 기여를 평가에 반영한 사례, 사내
+Q&amp;A가 AI 이후 어떻게 바뀌었는지에 관한 실증이다. 그래서 1장의 숫자는
+공개 Q&amp;A의 것이고, 회사 안에 회사 고유의 문제가 남는다는 말은 이
+책의 추론이다. 처방의 상당수는 효과를 확인한 공개 사례가 없는 「이 책의
+제안」이다. 세 빈칸은 맺음말 「아직 답하지 못한 것」에 모았다.</p>
+<h2 id="저자-소개">저자 소개</h2>
+<p><strong>김상기.</strong> DevRel을 했고 지금은 AX를 한다. 데브챗
+커뮤니티 출신 일곱 명이 함께 쓴 『코드 너머, 회사보다 오래 남을
+개발자』(한빛미디어, 2025)의 공저자 가운데 한 사람이다. 2026년 4월
+말부터 공개 책 저술 하네스(book-writer) 위에서 에이전트들과 함께 여러
+권을 써 왔고, 이 책이 가리키는 「DevRel Next」, 「AI를 빼고도 남는 것」,
+「디지털 워커를 맞이하는 HR」도 그렇게 만들었다. 이 책은 2026년 12월에
+만들었다.</p>
+<p>약 20년 동안 소프트웨어 개발, 프로세스 개선, 품질 보증 분야에서
+일했다. 소프트웨어 공학을 전공한 뒤 제품과 프로세스의 품질을 높이는 여러
+역할을 맡았고, 2018년부터 사내 연구 지식 공유 모임을, 2021년부터는
+외부에 연 개발자 커뮤니티를 운영하며 개발자 생태계를 넓히고 AI 같은 새
+기술을 조직에 들이는 일을 해 왔다. 그 커뮤니티는 2026년 11월 말 문을
+닫았다. 관심사는 개발 문화, 퍼스널 브랜딩, 소프트 스킬, 그리고 개발자의
+긴 경력 성장이다.</p>
+<ul>
+<li>저자 홈페이지: <a
+href="https://ksangki.vercel.app">ksangki.vercel.app</a></li>
+</ul>
+<p>본문의 저자 1인칭 서술은 저자가 AI 문제 해결 모임을 준비하던 분들과의
+인터뷰(2026-12)에서 한 답과 그 정리 글에 있는 사실로만 썼다. 리서치와
+계획 작성, 저술, 검수는 book-writer 하네스의 에이전트들이 맡았다(판권
+면의 제작 고지 참조).</p>
+<h2 id="책-정보">책 정보</h2>
+<ul>
+<li>파일: <code>AI-시대,-커뮤니티에-대해-말하다-v1.3.0.epub</code></li>
+<li>형식: EPUB 3 (ko)</li>
+<li>판본: v1.3.0 (2026-12-08)</li>
+<li>본문 그림 14점, 삽화 12점(표지와 삽화는 OpenAI 이미지 모델로 생성한
+상상 장면)</li>
+<li>표준 검증: epubcheck 통과</li>
+</ul>
+
+<p class="dl" style="justify-content:flex-start"><a href="../">웹에서 읽기</a><a href="../epub/AI-시대,-커뮤니티에-대해-말하다-v1.3.0.epub">EPUB 내려받기</a><a href="../presentation/">발표자료</a></p>
+</body></html>
